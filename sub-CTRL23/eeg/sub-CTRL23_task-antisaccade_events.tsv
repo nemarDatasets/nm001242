@@ -1,1817 +1,1817 @@
 onset	duration	trial_type	trigger_code	marker_type
-1.098	0.000	participant_response_R3	R 3	Stimulus
-1.098	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-16.368	0.000	eyes_open_onset	S 6	Stimulus
-46.406	0.000	eyes_closed_onset	S 7	Stimulus
-76.444	0.000	eyes_open_onset	S 6	Stimulus
-106.484	0.000	eyes_closed_onset	S 7	Stimulus
-137.570	0.000	participant_response_R3	R 3	Stimulus
-137.570	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-333.340	0.000	trial_start	S 1	Stimulus
+1.098	0.000	R 3	R 3	Stimulus
+1.098	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+16.368	0.000	open_eyes	S 6	Stimulus
+46.406	0.000	close_eyes	S 7	Stimulus
+76.444	0.000	open_eyes	S 6	Stimulus
+106.484	0.000	close_eyes	S 7	Stimulus
+137.570	0.000	R 3	R 3	Stimulus
+137.570	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+333.340	0.000	S 1	S 1	Stimulus
 333.478	0.000	fixation_neutral	S 11	Stimulus
 334.210	0.000	overlap_neutral	S 12	Stimulus
-334.436	0.000	antisaccade_target_neutral	S 10	Stimulus
+334.436	0.000	antisaccade_neutral	S 10	Stimulus
 335.260	0.000	feedback_window_neutral	S 14	Stimulus
-336.302	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-338.060	0.000	trial_start	S 1	Stimulus
+336.302	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+338.060	0.000	S 1	S 1	Stimulus
 338.176	0.000	fixation_positive	S 21	Stimulus
 339.202	0.000	overlap_positive	S 22	Stimulus
-339.426	0.000	antisaccade_target_positive	S 20	Stimulus
+339.426	0.000	antisaccade_positive	S 20	Stimulus
 340.256	0.000	feedback_window_positive	S 24	Stimulus
 340.710	0.000	black_screen_positive	S 25	Stimulus
-342.478	0.000	trial_start	S 1	Stimulus
+342.478	0.000	S 1	S 1	Stimulus
 342.624	0.000	fixation_neutral	S 11	Stimulus
 343.458	0.000	overlap_neutral	S 12	Stimulus
-343.694	0.000	antisaccade_target_neutral	S 10	Stimulus
+343.694	0.000	antisaccade_neutral	S 10	Stimulus
 344.530	0.000	feedback_window_neutral	S 14	Stimulus
-345.750	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-347.512	0.000	trial_start	S 1	Stimulus
+345.750	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+347.512	0.000	S 1	S 1	Stimulus
 347.640	0.000	fixation_neutral	S 11	Stimulus
 348.572	0.000	overlap_neutral	S 12	Stimulus
-348.798	0.000	antisaccade_target_neutral	S 10	Stimulus
+348.798	0.000	antisaccade_neutral	S 10	Stimulus
 349.622	0.000	feedback_window_neutral	S 14	Stimulus
-350.488	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-352.240	0.000	trial_start	S 1	Stimulus
+350.488	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+352.240	0.000	S 1	S 1	Stimulus
 352.384	0.000	fixation_negative	S 31	Stimulus
-353.518	0.000	participant_response_R1	R 1	Stimulus
-353.742	0.000	antisaccade_target_negative	S 30	Stimulus
+353.518	0.000	R 1	R 1	Stimulus
+353.742	0.000	antisaccade_negative	S 30	Stimulus
 354.570	0.000	feedback_window_negative	S 34	Stimulus
 355.446	0.000	black_screen_negative	S 35	Stimulus
-357.206	0.000	trial_start	S 1	Stimulus
+357.206	0.000	S 1	S 1	Stimulus
 357.358	0.000	fixation_neutral	S 11	Stimulus
 358.684	0.000	overlap_neutral	S 12	Stimulus
-358.908	0.000	antisaccade_cue_neutral_17	S 17	Stimulus
+358.908	0.000	S 17	S 17	Stimulus
 359.738	0.000	feedback_window_neutral	S 14	Stimulus
-362.160	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-363.916	0.000	trial_start	S 1	Stimulus
+362.160	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+363.916	0.000	S 1	S 1	Stimulus
 364.028	0.000	fixation_neutral	S 11	Stimulus
 364.852	0.000	overlap_neutral	S 12	Stimulus
-365.076	0.000	antisaccade_target_neutral	S 10	Stimulus
+365.076	0.000	antisaccade_neutral	S 10	Stimulus
 365.908	0.000	feedback_window_neutral	S 14	Stimulus
-366.990	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-368.752	0.000	trial_start	S 1	Stimulus
+366.990	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+368.752	0.000	S 1	S 1	Stimulus
 368.876	0.000	fixation_positive	S 21	Stimulus
 369.802	0.000	overlap_positive	S 22	Stimulus
-370.028	0.000	antisaccade_target_positive	S 20	Stimulus
+370.028	0.000	antisaccade_positive	S 20	Stimulus
 370.864	0.000	feedback_window_positive	S 24	Stimulus
 371.566	0.000	black_screen_positive	S 25	Stimulus
-373.326	0.000	trial_start	S 1	Stimulus
+373.326	0.000	S 1	S 1	Stimulus
 373.474	0.000	fixation_neutral	S 11	Stimulus
 375.010	0.000	overlap_neutral	S 12	Stimulus
-375.234	0.000	antisaccade_target_neutral	S 10	Stimulus
+375.234	0.000	antisaccade_neutral	S 10	Stimulus
 376.062	0.000	feedback_window_neutral	S 14	Stimulus
-376.478	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-378.242	0.000	trial_start	S 1	Stimulus
+376.478	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+378.242	0.000	S 1	S 1	Stimulus
 378.386	0.000	fixation_positive	S 21	Stimulus
 379.322	0.000	overlap_positive	S 22	Stimulus
-379.546	0.000	antisaccade_target_positive	S 20	Stimulus
+379.546	0.000	antisaccade_positive	S 20	Stimulus
 380.372	0.000	feedback_window_positive	S 24	Stimulus
 381.006	0.000	black_screen_positive	S 25	Stimulus
-382.766	0.000	trial_start	S 1	Stimulus
+382.766	0.000	S 1	S 1	Stimulus
 382.908	0.000	fixation_neutral	S 11	Stimulus
 383.646	0.000	overlap_neutral	S 12	Stimulus
-383.870	0.000	antisaccade_target_neutral	S 10	Stimulus
+383.870	0.000	antisaccade_neutral	S 10	Stimulus
 384.696	0.000	feedback_window_neutral	S 14	Stimulus
-385.558	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-387.312	0.000	trial_start	S 1	Stimulus
+385.558	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+387.312	0.000	S 1	S 1	Stimulus
 387.460	0.000	fixation_positive	S 21	Stimulus
 388.594	0.000	overlap_positive	S 22	Stimulus
-388.818	0.000	antisaccade_target_positive	S 20	Stimulus
+388.818	0.000	antisaccade_positive	S 20	Stimulus
 389.646	0.000	feedback_window_positive	S 24	Stimulus
 390.006	0.000	black_screen_positive	S 25	Stimulus
-391.764	0.000	trial_start	S 1	Stimulus
+391.764	0.000	S 1	S 1	Stimulus
 391.888	0.000	fixation_neutral	S 11	Stimulus
 393.114	0.000	overlap_neutral	S 12	Stimulus
-393.340	0.000	antisaccade_target_neutral	S 10	Stimulus
+393.340	0.000	antisaccade_neutral	S 10	Stimulus
 394.170	0.000	feedback_window_neutral	S 14	Stimulus
-395.848	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-397.610	0.000	trial_start	S 1	Stimulus
+395.848	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+397.610	0.000	S 1	S 1	Stimulus
 397.736	0.000	fixation_neutral	S 11	Stimulus
 398.662	0.000	overlap_neutral	S 12	Stimulus
-398.890	0.000	antisaccade_target_neutral	S 10	Stimulus
+398.890	0.000	antisaccade_neutral	S 10	Stimulus
 399.726	0.000	feedback_window_neutral	S 14	Stimulus
-399.984	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-401.746	0.000	trial_start	S 1	Stimulus
+399.984	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+401.746	0.000	S 1	S 1	Stimulus
 401.874	0.000	fixation_negative	S 31	Stimulus
-403.306	0.000	participant_response_R1	R 1	Stimulus
-403.538	0.000	antisaccade_target_negative	S 30	Stimulus
+403.306	0.000	R 1	R 1	Stimulus
+403.538	0.000	antisaccade_negative	S 30	Stimulus
 404.374	0.000	feedback_window_negative	S 34	Stimulus
 404.760	0.000	black_screen_negative	S 35	Stimulus
-406.516	0.000	trial_start	S 1	Stimulus
+406.516	0.000	S 1	S 1	Stimulus
 406.664	0.000	fixation_neutral	S 11	Stimulus
 407.796	0.000	overlap_neutral	S 12	Stimulus
-408.022	0.000	antisaccade_target_neutral	S 10	Stimulus
+408.022	0.000	antisaccade_neutral	S 10	Stimulus
 408.846	0.000	feedback_window_neutral	S 14	Stimulus
-409.520	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-411.280	0.000	trial_start	S 1	Stimulus
+409.520	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+411.280	0.000	S 1	S 1	Stimulus
 411.406	0.000	fixation_neutral	S 11	Stimulus
 412.130	0.000	overlap_neutral	S 12	Stimulus
-412.358	0.000	antisaccade_target_neutral	S 10	Stimulus
+412.358	0.000	antisaccade_neutral	S 10	Stimulus
 413.194	0.000	feedback_window_neutral	S 14	Stimulus
-413.752	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-415.516	0.000	trial_start	S 1	Stimulus
+413.752	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+415.516	0.000	S 1	S 1	Stimulus
 415.662	0.000	fixation_negative	S 31	Stimulus
-416.500	0.000	participant_response_R1	R 1	Stimulus
-416.736	0.000	antisaccade_target_negative	S 30	Stimulus
+416.500	0.000	R 1	R 1	Stimulus
+416.736	0.000	antisaccade_negative	S 30	Stimulus
 417.556	0.000	feedback_window_negative	S 34	Stimulus
 417.744	0.000	black_screen_negative	S 35	Stimulus
-419.508	0.000	trial_start	S 1	Stimulus
+419.508	0.000	S 1	S 1	Stimulus
 419.654	0.000	fixation_neutral	S 11	Stimulus
 420.986	0.000	overlap_neutral	S 12	Stimulus
-421.212	0.000	antisaccade_target_neutral	S 10	Stimulus
+421.212	0.000	antisaccade_neutral	S 10	Stimulus
 422.038	0.000	feedback_window_neutral	S 14	Stimulus
-422.320	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-424.078	0.000	trial_start	S 1	Stimulus
+422.320	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+424.078	0.000	S 1	S 1	Stimulus
 424.222	0.000	fixation_positive	S 21	Stimulus
 425.160	0.000	overlap_positive	S 22	Stimulus
-425.384	0.000	antisaccade_target_positive	S 20	Stimulus
+425.384	0.000	antisaccade_positive	S 20	Stimulus
 426.210	0.000	feedback_window_positive	S 24	Stimulus
 426.384	0.000	black_screen_positive	S 25	Stimulus
-428.148	0.000	trial_start	S 1	Stimulus
+428.148	0.000	S 1	S 1	Stimulus
 428.294	0.000	fixation_neutral	S 11	Stimulus
 429.428	0.000	overlap_neutral	S 12	Stimulus
-429.654	0.000	antisaccade_cue_neutral_13	S 13	Stimulus
+429.654	0.000	S 13	S 13	Stimulus
 430.480	0.000	feedback_window_neutral	S 14	Stimulus
-431.512	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-433.276	0.000	trial_start	S 1	Stimulus
+431.512	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+433.276	0.000	S 1	S 1	Stimulus
 433.400	0.000	fixation_neutral	S 11	Stimulus
 434.726	0.000	overlap_neutral	S 12	Stimulus
-434.954	0.000	antisaccade_target_neutral	S 10	Stimulus
+434.954	0.000	antisaccade_neutral	S 10	Stimulus
 435.788	0.000	feedback_window_neutral	S 14	Stimulus
-436.056	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-437.808	0.000	trial_start	S 1	Stimulus
+436.056	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+437.808	0.000	S 1	S 1	Stimulus
 437.954	0.000	fixation_positive	S 21	Stimulus
 438.888	0.000	overlap_positive	S 22	Stimulus
-439.114	0.000	antisaccade_target_positive	S 20	Stimulus
+439.114	0.000	antisaccade_positive	S 20	Stimulus
 439.940	0.000	feedback_window_positive	S 24	Stimulus
 440.272	0.000	black_screen_positive	S 25	Stimulus
-442.034	0.000	trial_start	S 1	Stimulus
+442.034	0.000	S 1	S 1	Stimulus
 442.162	0.000	fixation_neutral	S 11	Stimulus
 443.196	0.000	overlap_neutral	S 12	Stimulus
-443.430	0.000	antisaccade_target_neutral	S 10	Stimulus
+443.430	0.000	antisaccade_neutral	S 10	Stimulus
 444.266	0.000	feedback_window_neutral	S 14	Stimulus
-444.968	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-446.726	0.000	trial_start	S 1	Stimulus
+444.968	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+446.726	0.000	S 1	S 1	Stimulus
 446.856	0.000	fixation_neutral	S 11	Stimulus
 447.986	0.000	overlap_neutral	S 12	Stimulus
-448.212	0.000	antisaccade_target_neutral	S 10	Stimulus
+448.212	0.000	antisaccade_neutral	S 10	Stimulus
 449.038	0.000	feedback_window_neutral	S 14	Stimulus
-449.568	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-451.338	0.000	trial_start	S 1	Stimulus
+449.568	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+451.338	0.000	S 1	S 1	Stimulus
 451.482	0.000	fixation_negative	S 31	Stimulus
-452.818	0.000	participant_response_R1	R 1	Stimulus
-453.044	0.000	antisaccade_target_negative	S 30	Stimulus
+452.818	0.000	R 1	R 1	Stimulus
+453.044	0.000	antisaccade_negative	S 30	Stimulus
 453.868	0.000	feedback_window_negative	S 34	Stimulus
 454.314	0.000	black_screen_negative	S 35	Stimulus
-456.086	0.000	trial_start	S 1	Stimulus
+456.086	0.000	S 1	S 1	Stimulus
 456.234	0.000	fixation_neutral	S 11	Stimulus
 456.968	0.000	overlap_neutral	S 12	Stimulus
-457.192	0.000	antisaccade_target_neutral	S 10	Stimulus
+457.192	0.000	antisaccade_neutral	S 10	Stimulus
 458.018	0.000	feedback_window_neutral	S 14	Stimulus
-458.184	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-459.932	0.000	trial_start	S 1	Stimulus
+458.184	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+459.932	0.000	S 1	S 1	Stimulus
 460.060	0.000	fixation_neutral	S 11	Stimulus
 460.986	0.000	overlap_neutral	S 12	Stimulus
-461.214	0.000	antisaccade_target_neutral	S 10	Stimulus
+461.214	0.000	antisaccade_neutral	S 10	Stimulus
 462.050	0.000	feedback_window_neutral	S 14	Stimulus
-462.288	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-464.052	0.000	trial_start	S 1	Stimulus
+462.288	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+464.052	0.000	S 1	S 1	Stimulus
 464.180	0.000	fixation_negative	S 31	Stimulus
-465.206	0.000	participant_response_R1	R 1	Stimulus
-465.430	0.000	antisaccade_cue_negative_33	S 33	Stimulus
+465.206	0.000	R 1	R 1	Stimulus
+465.430	0.000	S 33	S 33	Stimulus
 466.260	0.000	feedback_window_negative	S 34	Stimulus
 466.696	0.000	black_screen_negative	S 35	Stimulus
-468.460	0.000	trial_start	S 1	Stimulus
+468.460	0.000	S 1	S 1	Stimulus
 468.606	0.000	fixation_neutral	S 11	Stimulus
 469.926	0.000	overlap_neutral	S 12	Stimulus
-470.160	0.000	antisaccade_target_neutral	S 10	Stimulus
+470.160	0.000	antisaccade_neutral	S 10	Stimulus
 470.998	0.000	feedback_window_neutral	S 14	Stimulus
-471.312	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-473.078	0.000	trial_start	S 1	Stimulus
+471.312	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+473.078	0.000	S 1	S 1	Stimulus
 473.208	0.000	fixation_neutral	S 11	Stimulus
 473.934	0.000	overlap_neutral	S 12	Stimulus
-474.162	0.000	antisaccade_target_neutral	S 10	Stimulus
+474.162	0.000	antisaccade_neutral	S 10	Stimulus
 474.996	0.000	feedback_window_neutral	S 14	Stimulus
-475.512	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-477.278	0.000	trial_start	S 1	Stimulus
+475.512	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+477.278	0.000	S 1	S 1	Stimulus
 477.436	0.000	fixation_positive	S 21	Stimulus
 478.460	0.000	overlap_positive	S 22	Stimulus
-478.690	0.000	antisaccade_target_positive	S 20	Stimulus
+478.690	0.000	antisaccade_positive	S 20	Stimulus
 479.526	0.000	feedback_window_positive	S 24	Stimulus
 479.682	0.000	black_screen_positive	S 25	Stimulus
-481.446	0.000	trial_start	S 1	Stimulus
+481.446	0.000	S 1	S 1	Stimulus
 481.602	0.000	fixation_neutral	S 11	Stimulus
 482.526	0.000	overlap_neutral	S 12	Stimulus
-482.752	0.000	antisaccade_target_neutral	S 10	Stimulus
+482.752	0.000	antisaccade_neutral	S 10	Stimulus
 483.578	0.000	feedback_window_neutral	S 14	Stimulus
-483.728	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-485.492	0.000	trial_start	S 1	Stimulus
+483.728	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+485.492	0.000	S 1	S 1	Stimulus
 485.622	0.000	fixation_neutral	S 11	Stimulus
 486.848	0.000	overlap_neutral	S 12	Stimulus
-487.072	0.000	antisaccade_target_neutral	S 10	Stimulus
+487.072	0.000	antisaccade_neutral	S 10	Stimulus
 487.902	0.000	feedback_window_neutral	S 14	Stimulus
-488.050	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-489.800	0.000	trial_start	S 1	Stimulus
+488.050	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+489.800	0.000	S 1	S 1	Stimulus
 489.928	0.000	fixation_positive	S 21	Stimulus
 490.654	0.000	overlap_positive	S 22	Stimulus
-490.878	0.000	antisaccade_target_positive	S 20	Stimulus
+490.878	0.000	antisaccade_positive	S 20	Stimulus
 491.712	0.000	feedback_window_positive	S 24	Stimulus
 491.734	0.000	black_screen_positive	S 25	Stimulus
-493.492	0.000	trial_start	S 1	Stimulus
+493.492	0.000	S 1	S 1	Stimulus
 493.642	0.000	fixation_neutral	S 11	Stimulus
 494.578	0.000	overlap_neutral	S 12	Stimulus
-494.802	0.000	antisaccade_target_neutral	S 10	Stimulus
+494.802	0.000	antisaccade_neutral	S 10	Stimulus
 495.628	0.000	feedback_window_neutral	S 14	Stimulus
-496.154	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-497.908	0.000	trial_start	S 1	Stimulus
+496.154	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+497.908	0.000	S 1	S 1	Stimulus
 498.030	0.000	fixation_positive	S 21	Stimulus
 499.156	0.000	overlap_positive	S 22	Stimulus
-499.384	0.000	antisaccade_target_positive	S 20	Stimulus
+499.384	0.000	antisaccade_positive	S 20	Stimulus
 500.220	0.000	feedback_window_positive	S 24	Stimulus
 500.714	0.000	black_screen_positive	S 25	Stimulus
-502.482	0.000	trial_start	S 1	Stimulus
+502.482	0.000	S 1	S 1	Stimulus
 502.628	0.000	fixation_neutral	S 11	Stimulus
 503.964	0.000	overlap_neutral	S 12	Stimulus
-504.190	0.000	antisaccade_target_neutral	S 10	Stimulus
+504.190	0.000	antisaccade_neutral	S 10	Stimulus
 505.016	0.000	feedback_window_neutral	S 14	Stimulus
-505.512	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-507.274	0.000	trial_start	S 1	Stimulus
+505.512	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+507.274	0.000	S 1	S 1	Stimulus
 507.398	0.000	fixation_negative	S 31	Stimulus
-508.924	0.000	participant_response_R1	R 1	Stimulus
-509.150	0.000	antisaccade_target_negative	S 30	Stimulus
+508.924	0.000	R 1	R 1	Stimulus
+509.150	0.000	antisaccade_negative	S 30	Stimulus
 509.982	0.000	feedback_window_negative	S 34	Stimulus
 510.354	0.000	black_screen_negative	S 35	Stimulus
-512.122	0.000	trial_start	S 1	Stimulus
+512.122	0.000	S 1	S 1	Stimulus
 512.250	0.000	fixation_neutral	S 11	Stimulus
 512.974	0.000	overlap_neutral	S 12	Stimulus
-513.200	0.000	antisaccade_target_neutral	S 10	Stimulus
+513.200	0.000	antisaccade_neutral	S 10	Stimulus
 514.034	0.000	feedback_window_neutral	S 14	Stimulus
-514.122	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-515.892	0.000	trial_start	S 1	Stimulus
+514.122	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+515.892	0.000	S 1	S 1	Stimulus
 516.022	0.000	fixation_neutral	S 11	Stimulus
 516.854	0.000	overlap_neutral	S 12	Stimulus
-517.088	0.000	antisaccade_target_neutral	S 10	Stimulus
+517.088	0.000	antisaccade_neutral	S 10	Stimulus
 517.924	0.000	feedback_window_neutral	S 14	Stimulus
-518.074	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-519.848	0.000	trial_start	S 1	Stimulus
+518.074	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+519.848	0.000	S 1	S 1	Stimulus
 520.004	0.000	fixation_positive	S 21	Stimulus
 520.930	0.000	overlap_positive	S 22	Stimulus
-521.154	0.000	antisaccade_target_positive	S 20	Stimulus
+521.154	0.000	antisaccade_positive	S 20	Stimulus
 521.982	0.000	feedback_window_positive	S 24	Stimulus
 522.026	0.000	black_screen_positive	S 25	Stimulus
-523.780	0.000	trial_start	S 1	Stimulus
+523.780	0.000	S 1	S 1	Stimulus
 523.908	0.000	fixation_neutral	S 11	Stimulus
 524.834	0.000	overlap_neutral	S 12	Stimulus
-525.062	0.000	antisaccade_target_neutral	S 10	Stimulus
+525.062	0.000	antisaccade_neutral	S 10	Stimulus
 525.898	0.000	feedback_window_neutral	S 14	Stimulus
-526.034	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-527.798	0.000	trial_start	S 1	Stimulus
+526.034	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+527.798	0.000	S 1	S 1	Stimulus
 527.926	0.000	fixation_neutral	S 11	Stimulus
 529.058	0.000	overlap_neutral	S 12	Stimulus
-529.282	0.000	antisaccade_target_neutral	S 10	Stimulus
+529.282	0.000	antisaccade_neutral	S 10	Stimulus
 530.108	0.000	feedback_window_neutral	S 14	Stimulus
-530.450	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-532.228	0.000	trial_start	S 1	Stimulus
+530.450	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+532.228	0.000	S 1	S 1	Stimulus
 532.372	0.000	fixation_negative	S 31	Stimulus
-533.110	0.000	participant_response_R1	R 1	Stimulus
-533.336	0.000	antisaccade_target_negative	S 30	Stimulus
+533.110	0.000	R 1	R 1	Stimulus
+533.336	0.000	antisaccade_negative	S 30	Stimulus
 534.162	0.000	feedback_window_negative	S 34	Stimulus
 534.282	0.000	black_screen_negative	S 35	Stimulus
-536.058	0.000	trial_start	S 1	Stimulus
+536.058	0.000	S 1	S 1	Stimulus
 536.204	0.000	fixation_neutral	S 11	Stimulus
 537.740	0.000	overlap_neutral	S 12	Stimulus
-537.966	0.000	antisaccade_target_neutral	S 10	Stimulus
+537.966	0.000	antisaccade_neutral	S 10	Stimulus
 538.792	0.000	feedback_window_neutral	S 14	Stimulus
-538.908	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-540.664	0.000	trial_start	S 1	Stimulus
+538.908	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+540.664	0.000	S 1	S 1	Stimulus
 540.790	0.000	fixation_neutral	S 11	Stimulus
 541.716	0.000	overlap_neutral	S 12	Stimulus
-541.944	0.000	antisaccade_target_neutral	S 10	Stimulus
+541.944	0.000	antisaccade_neutral	S 10	Stimulus
 542.778	0.000	feedback_window_neutral	S 14	Stimulus
-543.202	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-544.980	0.000	trial_start	S 1	Stimulus
+543.202	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+544.980	0.000	S 1	S 1	Stimulus
 545.104	0.000	fixation_positive	S 21	Stimulus
 546.130	0.000	overlap_positive	S 22	Stimulus
-546.356	0.000	antisaccade_target_positive	S 20	Stimulus
+546.356	0.000	antisaccade_positive	S 20	Stimulus
 547.186	0.000	feedback_window_positive	S 24	Stimulus
 547.458	0.000	black_screen_positive	S 25	Stimulus
-549.226	0.000	trial_start	S 1	Stimulus
+549.226	0.000	S 1	S 1	Stimulus
 549.382	0.000	fixation_neutral	S 11	Stimulus
 550.510	0.000	overlap_neutral	S 12	Stimulus
-550.734	0.000	antisaccade_target_neutral	S 10	Stimulus
+550.734	0.000	antisaccade_neutral	S 10	Stimulus
 551.562	0.000	feedback_window_neutral	S 14	Stimulus
-551.866	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-553.638	0.000	trial_start	S 1	Stimulus
+551.866	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+553.638	0.000	S 1	S 1	Stimulus
 553.786	0.000	fixation_neutral	S 11	Stimulus
 555.104	0.000	overlap_neutral	S 12	Stimulus
-555.338	0.000	antisaccade_target_neutral	S 10	Stimulus
+555.338	0.000	antisaccade_neutral	S 10	Stimulus
 556.158	0.000	feedback_window_neutral	S 14	Stimulus
-556.404	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-558.168	0.000	trial_start	S 1	Stimulus
+556.404	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+558.168	0.000	S 1	S 1	Stimulus
 558.318	0.000	fixation_negative	S 31	Stimulus
-559.846	0.000	participant_response_R1	R 1	Stimulus
-560.070	0.000	antisaccade_target_negative	S 30	Stimulus
+559.846	0.000	R 1	R 1	Stimulus
+560.070	0.000	antisaccade_negative	S 30	Stimulus
 560.898	0.000	feedback_window_negative	S 34	Stimulus
 560.948	0.000	black_screen_negative	S 35	Stimulus
-562.714	0.000	trial_start	S 1	Stimulus
+562.714	0.000	S 1	S 1	Stimulus
 562.864	0.000	fixation_neutral	S 11	Stimulus
 564.400	0.000	overlap_neutral	S 12	Stimulus
-564.626	0.000	antisaccade_target_neutral	S 10	Stimulus
+564.626	0.000	antisaccade_neutral	S 10	Stimulus
 565.452	0.000	feedback_window_neutral	S 14	Stimulus
-565.748	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-567.506	0.000	trial_start	S 1	Stimulus
+565.748	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+567.506	0.000	S 1	S 1	Stimulus
 567.636	0.000	fixation_neutral	S 11	Stimulus
 568.368	0.000	overlap_neutral	S 12	Stimulus
-568.592	0.000	antisaccade_target_neutral	S 10	Stimulus
+568.592	0.000	antisaccade_neutral	S 10	Stimulus
 569.418	0.000	feedback_window_neutral	S 14	Stimulus
-569.564	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-571.316	0.000	trial_start	S 1	Stimulus
+569.564	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+571.316	0.000	S 1	S 1	Stimulus
 571.462	0.000	fixation_negative	S 31	Stimulus
-572.396	0.000	participant_response_R1	R 1	Stimulus
-572.622	0.000	antisaccade_target_negative	S 30	Stimulus
+572.396	0.000	R 1	R 1	Stimulus
+572.622	0.000	antisaccade_negative	S 30	Stimulus
 573.448	0.000	feedback_window_negative	S 34	Stimulus
 574.732	0.000	black_screen_negative	S 35	Stimulus
-576.490	0.000	trial_start	S 1	Stimulus
+576.490	0.000	S 1	S 1	Stimulus
 576.626	0.000	fixation_neutral	S 11	Stimulus
 577.364	0.000	overlap_neutral	S 12	Stimulus
-577.590	0.000	antisaccade_target_neutral	S 10	Stimulus
+577.590	0.000	antisaccade_neutral	S 10	Stimulus
 578.416	0.000	feedback_window_neutral	S 14	Stimulus
-580.338	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-582.098	0.000	trial_start	S 1	Stimulus
+580.338	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+582.098	0.000	S 1	S 1	Stimulus
 582.216	0.000	fixation_negative	S 31	Stimulus
-583.342	0.000	participant_response_R1	R 1	Stimulus
-583.570	0.000	antisaccade_target_negative	S 30	Stimulus
+583.342	0.000	R 1	R 1	Stimulus
+583.570	0.000	antisaccade_negative	S 30	Stimulus
 584.404	0.000	feedback_window_negative	S 34	Stimulus
 584.580	0.000	black_screen_negative	S 35	Stimulus
-586.344	0.000	trial_start	S 1	Stimulus
+586.344	0.000	S 1	S 1	Stimulus
 586.472	0.000	fixation_neutral	S 11	Stimulus
 587.200	0.000	overlap_neutral	S 12	Stimulus
-587.426	0.000	antisaccade_target_neutral	S 10	Stimulus
+587.426	0.000	antisaccade_neutral	S 10	Stimulus
 588.250	0.000	feedback_window_neutral	S 14	Stimulus
-589.244	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-591.006	0.000	trial_start	S 1	Stimulus
+589.244	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+591.006	0.000	S 1	S 1	Stimulus
 591.148	0.000	fixation_positive	S 21	Stimulus
 592.084	0.000	overlap_positive	S 22	Stimulus
-592.308	0.000	antisaccade_target_positive	S 20	Stimulus
+592.308	0.000	antisaccade_positive	S 20	Stimulus
 593.134	0.000	feedback_window_positive	S 24	Stimulus
 593.460	0.000	black_screen_positive	S 25	Stimulus
-595.208	0.000	trial_start	S 1	Stimulus
+595.208	0.000	S 1	S 1	Stimulus
 595.332	0.000	fixation_neutral	S 11	Stimulus
 596.358	0.000	overlap_neutral	S 12	Stimulus
-596.582	0.000	antisaccade_target_neutral	S 10	Stimulus
+596.582	0.000	antisaccade_neutral	S 10	Stimulus
 597.414	0.000	feedback_window_neutral	S 14	Stimulus
-597.524	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-599.290	0.000	trial_start	S 1	Stimulus
+597.524	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+599.290	0.000	S 1	S 1	Stimulus
 599.418	0.000	fixation_neutral	S 11	Stimulus
 600.946	0.000	overlap_neutral	S 12	Stimulus
-601.174	0.000	antisaccade_target_neutral	S 10	Stimulus
+601.174	0.000	antisaccade_neutral	S 10	Stimulus
 602.008	0.000	feedback_window_neutral	S 14	Stimulus
-602.114	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-603.880	0.000	trial_start	S 1	Stimulus
+602.114	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+603.880	0.000	S 1	S 1	Stimulus
 604.018	0.000	fixation_negative	S 31	Stimulus
-605.150	0.000	participant_response_R1	R 1	Stimulus
-605.374	0.000	antisaccade_target_negative	S 30	Stimulus
+605.150	0.000	R 1	R 1	Stimulus
+605.374	0.000	antisaccade_negative	S 30	Stimulus
 606.200	0.000	feedback_window_negative	S 34	Stimulus
 606.348	0.000	black_screen_negative	S 35	Stimulus
-608.116	0.000	trial_start	S 1	Stimulus
+608.116	0.000	S 1	S 1	Stimulus
 608.238	0.000	fixation_neutral	S 11	Stimulus
 608.962	0.000	overlap_neutral	S 12	Stimulus
-609.190	0.000	antisaccade_target_neutral	S 10	Stimulus
+609.190	0.000	antisaccade_neutral	S 10	Stimulus
 610.026	0.000	feedback_window_neutral	S 14	Stimulus
-610.412	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-612.162	0.000	trial_start	S 1	Stimulus
+610.412	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+612.162	0.000	S 1	S 1	Stimulus
 612.316	0.000	fixation_neutral	S 11	Stimulus
 613.252	0.000	overlap_neutral	S 12	Stimulus
-613.476	0.000	antisaccade_target_neutral	S 10	Stimulus
+613.476	0.000	antisaccade_neutral	S 10	Stimulus
 614.302	0.000	feedback_window_neutral	S 14	Stimulus
-614.444	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-616.218	0.000	trial_start	S 1	Stimulus
+614.444	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+616.218	0.000	S 1	S 1	Stimulus
 616.344	0.000	fixation_positive	S 21	Stimulus
 617.872	0.000	overlap_positive	S 22	Stimulus
-618.100	0.000	antisaccade_target_positive	S 20	Stimulus
+618.100	0.000	antisaccade_positive	S 20	Stimulus
 618.934	0.000	feedback_window_positive	S 24	Stimulus
 621.484	0.000	black_screen_positive	S 25	Stimulus
-623.242	0.000	trial_start	S 1	Stimulus
+623.242	0.000	S 1	S 1	Stimulus
 623.390	0.000	fixation_neutral	S 11	Stimulus
 624.522	0.000	overlap_neutral	S 12	Stimulus
-624.746	0.000	antisaccade_cue_neutral_13	S 13	Stimulus
+624.746	0.000	S 13	S 13	Stimulus
 625.572	0.000	feedback_window_neutral	S 14	Stimulus
-626.604	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-628.370	0.000	trial_start	S 1	Stimulus
+626.604	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+628.370	0.000	S 1	S 1	Stimulus
 628.524	0.000	fixation_positive	S 21	Stimulus
 629.550	0.000	overlap_positive	S 22	Stimulus
-629.780	0.000	antisaccade_target_positive	S 20	Stimulus
+629.780	0.000	antisaccade_positive	S 20	Stimulus
 630.616	0.000	feedback_window_positive	S 24	Stimulus
 631.404	0.000	black_screen_positive	S 25	Stimulus
-633.156	0.000	trial_start	S 1	Stimulus
+633.156	0.000	S 1	S 1	Stimulus
 633.304	0.000	fixation_neutral	S 11	Stimulus
 634.238	0.000	overlap_neutral	S 12	Stimulus
-634.462	0.000	antisaccade_target_neutral	S 10	Stimulus
+634.462	0.000	antisaccade_neutral	S 10	Stimulus
 635.288	0.000	feedback_window_neutral	S 14	Stimulus
-635.404	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-637.164	0.000	trial_start	S 1	Stimulus
+635.404	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+637.164	0.000	S 1	S 1	Stimulus
 637.318	0.000	fixation_negative	S 31	Stimulus
-638.044	0.000	participant_response_R1	R 1	Stimulus
-638.270	0.000	antisaccade_target_negative	S 30	Stimulus
+638.044	0.000	R 1	R 1	Stimulus
+638.270	0.000	antisaccade_negative	S 30	Stimulus
 639.098	0.000	feedback_window_negative	S 34	Stimulus
 640.806	0.000	black_screen_negative	S 35	Stimulus
-642.560	0.000	trial_start	S 1	Stimulus
+642.560	0.000	S 1	S 1	Stimulus
 642.668	0.000	fixation_neutral	S 11	Stimulus
 643.592	0.000	overlap_neutral	S 12	Stimulus
-643.818	0.000	antisaccade_target_neutral	S 10	Stimulus
+643.818	0.000	antisaccade_neutral	S 10	Stimulus
 644.650	0.000	feedback_window_neutral	S 14	Stimulus
-645.716	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-647.472	0.000	trial_start	S 1	Stimulus
+645.716	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+647.472	0.000	S 1	S 1	Stimulus
 647.618	0.000	fixation_negative	S 31	Stimulus
-648.952	0.000	participant_response_R1	R 1	Stimulus
-649.176	0.000	antisaccade_target_negative	S 30	Stimulus
+648.952	0.000	R 1	R 1	Stimulus
+649.176	0.000	antisaccade_negative	S 30	Stimulus
 650.000	0.000	feedback_window_negative	S 34	Stimulus
 650.076	0.000	black_screen_negative	S 35	Stimulus
-651.836	0.000	trial_start	S 1	Stimulus
+651.836	0.000	S 1	S 1	Stimulus
 651.960	0.000	fixation_neutral	S 11	Stimulus
 652.684	0.000	overlap_neutral	S 12	Stimulus
-652.912	0.000	antisaccade_target_neutral	S 10	Stimulus
+652.912	0.000	antisaccade_neutral	S 10	Stimulus
 653.748	0.000	feedback_window_neutral	S 14	Stimulus
-653.868	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-655.624	0.000	trial_start	S 1	Stimulus
+653.868	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+655.624	0.000	S 1	S 1	Stimulus
 655.756	0.000	fixation_neutral	S 11	Stimulus
 656.682	0.000	overlap_neutral	S 12	Stimulus
-656.910	0.000	antisaccade_cue_neutral_17	S 17	Stimulus
+656.910	0.000	S 17	S 17	Stimulus
 657.746	0.000	feedback_window_neutral	S 14	Stimulus
-658.220	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-659.990	0.000	trial_start	S 1	Stimulus
+658.220	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+659.990	0.000	S 1	S 1	Stimulus
 660.112	0.000	fixation_positive	S 21	Stimulus
 661.440	0.000	overlap_positive	S 22	Stimulus
-661.668	0.000	antisaccade_target_positive	S 20	Stimulus
+661.668	0.000	antisaccade_positive	S 20	Stimulus
 662.504	0.000	feedback_window_positive	S 24	Stimulus
 662.782	0.000	black_screen_positive	S 25	Stimulus
-664.544	0.000	trial_start	S 1	Stimulus
+664.544	0.000	S 1	S 1	Stimulus
 664.670	0.000	fixation_neutral	S 11	Stimulus
 665.594	0.000	overlap_neutral	S 12	Stimulus
-665.822	0.000	antisaccade_target_neutral	S 10	Stimulus
+665.822	0.000	antisaccade_neutral	S 10	Stimulus
 666.658	0.000	feedback_window_neutral	S 14	Stimulus
-667.006	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-668.780	0.000	trial_start	S 1	Stimulus
+667.006	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+668.780	0.000	S 1	S 1	Stimulus
 668.904	0.000	fixation_negative	S 31	Stimulus
-669.630	0.000	participant_response_R1	R 1	Stimulus
-669.860	0.000	antisaccade_target_negative	S 30	Stimulus
+669.630	0.000	R 1	R 1	Stimulus
+669.860	0.000	antisaccade_negative	S 30	Stimulus
 670.694	0.000	feedback_window_negative	S 34	Stimulus
 670.982	0.000	black_screen_negative	S 35	Stimulus
-672.736	0.000	trial_start	S 1	Stimulus
+672.736	0.000	S 1	S 1	Stimulus
 672.864	0.000	fixation_neutral	S 11	Stimulus
 673.690	0.000	overlap_neutral	S 12	Stimulus
-673.916	0.000	antisaccade_target_neutral	S 10	Stimulus
+673.916	0.000	antisaccade_neutral	S 10	Stimulus
 674.746	0.000	feedback_window_neutral	S 14	Stimulus
-674.926	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-676.686	0.000	trial_start	S 1	Stimulus
+674.926	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+676.686	0.000	S 1	S 1	Stimulus
 676.834	0.000	fixation_positive	S 21	Stimulus
 677.768	0.000	overlap_positive	S 22	Stimulus
-677.994	0.000	antisaccade_target_positive	S 20	Stimulus
+677.994	0.000	antisaccade_positive	S 20	Stimulus
 678.820	0.000	feedback_window_positive	S 24	Stimulus
 678.878	0.000	black_screen_positive	S 25	Stimulus
-680.654	0.000	trial_start	S 1	Stimulus
+680.654	0.000	S 1	S 1	Stimulus
 680.780	0.000	fixation_neutral	S 11	Stimulus
 682.306	0.000	overlap_neutral	S 12	Stimulus
-682.534	0.000	antisaccade_target_neutral	S 10	Stimulus
+682.534	0.000	antisaccade_neutral	S 10	Stimulus
 683.368	0.000	feedback_window_neutral	S 14	Stimulus
-683.590	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-685.350	0.000	trial_start	S 1	Stimulus
+683.590	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+685.350	0.000	S 1	S 1	Stimulus
 685.498	0.000	fixation_negative	S 31	Stimulus
-686.234	0.000	participant_response_R1	R 1	Stimulus
-686.458	0.000	antisaccade_target_negative	S 30	Stimulus
+686.234	0.000	R 1	R 1	Stimulus
+686.458	0.000	antisaccade_negative	S 30	Stimulus
 687.284	0.000	feedback_window_negative	S 34	Stimulus
 687.534	0.000	black_screen_negative	S 35	Stimulus
-689.300	0.000	trial_start	S 1	Stimulus
+689.300	0.000	S 1	S 1	Stimulus
 689.448	0.000	fixation_neutral	S 11	Stimulus
 690.382	0.000	overlap_neutral	S 12	Stimulus
-690.608	0.000	antisaccade_target_neutral	S 10	Stimulus
+690.608	0.000	antisaccade_neutral	S 10	Stimulus
 691.434	0.000	feedback_window_neutral	S 14	Stimulus
-691.582	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-693.352	0.000	trial_start	S 1	Stimulus
+691.582	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+693.352	0.000	S 1	S 1	Stimulus
 693.494	0.000	fixation_positive	S 21	Stimulus
 694.612	0.000	overlap_positive	S 22	Stimulus
-694.846	0.000	antisaccade_target_positive	S 20	Stimulus
+694.846	0.000	antisaccade_positive	S 20	Stimulus
 695.686	0.000	feedback_window_positive	S 24	Stimulus
 696.094	0.000	black_screen_positive	S 25	Stimulus
-697.846	0.000	trial_start	S 1	Stimulus
+697.846	0.000	S 1	S 1	Stimulus
 697.976	0.000	fixation_neutral	S 11	Stimulus
 698.802	0.000	overlap_neutral	S 12	Stimulus
-699.026	0.000	antisaccade_target_neutral	S 10	Stimulus
+699.026	0.000	antisaccade_neutral	S 10	Stimulus
 699.858	0.000	feedback_window_neutral	S 14	Stimulus
-700.072	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-701.840	0.000	trial_start	S 1	Stimulus
+700.072	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+701.840	0.000	S 1	S 1	Stimulus
 701.988	0.000	fixation_negative	S 31	Stimulus
-703.018	0.000	participant_response_R1	R 1	Stimulus
-703.250	0.000	antisaccade_target_negative	S 30	Stimulus
+703.018	0.000	R 1	R 1	Stimulus
+703.250	0.000	antisaccade_negative	S 30	Stimulus
 704.086	0.000	feedback_window_negative	S 34	Stimulus
 704.294	0.000	black_screen_negative	S 35	Stimulus
-706.066	0.000	trial_start	S 1	Stimulus
+706.066	0.000	S 1	S 1	Stimulus
 706.214	0.000	fixation_neutral	S 11	Stimulus
 707.148	0.000	overlap_neutral	S 12	Stimulus
-707.374	0.000	antisaccade_target_neutral	S 10	Stimulus
+707.374	0.000	antisaccade_neutral	S 10	Stimulus
 708.200	0.000	feedback_window_neutral	S 14	Stimulus
-708.518	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-710.276	0.000	trial_start	S 1	Stimulus
+708.518	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+710.276	0.000	S 1	S 1	Stimulus
 710.430	0.000	fixation_negative	S 31	Stimulus
-711.156	0.000	participant_response_R1	R 1	Stimulus
-711.380	0.000	antisaccade_target_negative	S 30	Stimulus
+711.156	0.000	R 1	R 1	Stimulus
+711.380	0.000	antisaccade_negative	S 30	Stimulus
 712.208	0.000	feedback_window_negative	S 34	Stimulus
 712.334	0.000	black_screen_negative	S 35	Stimulus
-714.086	0.000	trial_start	S 1	Stimulus
+714.086	0.000	S 1	S 1	Stimulus
 714.242	0.000	fixation_neutral	S 11	Stimulus
 715.366	0.000	overlap_neutral	S 12	Stimulus
-715.592	0.000	antisaccade_target_neutral	S 10	Stimulus
+715.592	0.000	antisaccade_neutral	S 10	Stimulus
 716.420	0.000	feedback_window_neutral	S 14	Stimulus
-716.566	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-718.338	0.000	trial_start	S 1	Stimulus
+716.566	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+718.338	0.000	S 1	S 1	Stimulus
 718.496	0.000	fixation_positive	S 21	Stimulus
 720.024	0.000	overlap_positive	S 22	Stimulus
-720.248	0.000	antisaccade_target_positive	S 20	Stimulus
+720.248	0.000	antisaccade_positive	S 20	Stimulus
 721.078	0.000	feedback_window_positive	S 24	Stimulus
 722.414	0.000	black_screen_positive	S 25	Stimulus
-724.178	0.000	trial_start	S 1	Stimulus
+724.178	0.000	S 1	S 1	Stimulus
 724.322	0.000	fixation_neutral	S 11	Stimulus
 725.056	0.000	overlap_neutral	S 12	Stimulus
-725.280	0.000	antisaccade_target_neutral	S 10	Stimulus
+725.280	0.000	antisaccade_neutral	S 10	Stimulus
 726.108	0.000	feedback_window_neutral	S 14	Stimulus
-726.486	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-728.240	0.000	trial_start	S 1	Stimulus
+726.486	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+728.240	0.000	S 1	S 1	Stimulus
 728.392	0.000	fixation_neutral	S 11	Stimulus
 729.326	0.000	overlap_neutral	S 12	Stimulus
-729.552	0.000	antisaccade_target_neutral	S 10	Stimulus
+729.552	0.000	antisaccade_neutral	S 10	Stimulus
 730.378	0.000	feedback_window_neutral	S 14	Stimulus
-730.568	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-732.332	0.000	trial_start	S 1	Stimulus
+730.568	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+732.332	0.000	S 1	S 1	Stimulus
 732.458	0.000	fixation_negative	S 31	Stimulus
-733.184	0.000	participant_response_R1	R 1	Stimulus
-733.412	0.000	antisaccade_target_negative	S 30	Stimulus
+733.184	0.000	R 1	R 1	Stimulus
+733.412	0.000	antisaccade_negative	S 30	Stimulus
 734.248	0.000	feedback_window_negative	S 34	Stimulus
 734.710	0.000	black_screen_negative	S 35	Stimulus
-736.470	0.000	trial_start	S 1	Stimulus
+736.470	0.000	S 1	S 1	Stimulus
 736.618	0.000	fixation_neutral	S 11	Stimulus
 737.452	0.000	overlap_neutral	S 12	Stimulus
-737.688	0.000	antisaccade_target_neutral	S 10	Stimulus
+737.688	0.000	antisaccade_neutral	S 10	Stimulus
 738.526	0.000	feedback_window_neutral	S 14	Stimulus
-738.632	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-740.392	0.000	trial_start	S 1	Stimulus
+738.632	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+740.392	0.000	S 1	S 1	Stimulus
 740.538	0.000	fixation_positive	S 21	Stimulus
 741.576	0.000	overlap_positive	S 22	Stimulus
-741.810	0.000	antisaccade_target_positive	S 20	Stimulus
+741.810	0.000	antisaccade_positive	S 20	Stimulus
 742.628	0.000	feedback_window_positive	S 24	Stimulus
 743.280	0.000	black_screen_positive	S 25	Stimulus
-745.042	0.000	trial_start	S 1	Stimulus
+745.042	0.000	S 1	S 1	Stimulus
 745.176	0.000	fixation_neutral	S 11	Stimulus
 745.914	0.000	overlap_neutral	S 12	Stimulus
-746.138	0.000	antisaccade_target_neutral	S 10	Stimulus
+746.138	0.000	antisaccade_neutral	S 10	Stimulus
 746.964	0.000	feedback_window_neutral	S 14	Stimulus
-747.256	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-749.022	0.000	trial_start	S 1	Stimulus
+747.256	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+749.022	0.000	S 1	S 1	Stimulus
 749.168	0.000	fixation_negative	S 31	Stimulus
-750.704	0.000	participant_response_R1	R 1	Stimulus
-750.930	0.000	antisaccade_target_negative	S 30	Stimulus
+750.704	0.000	R 1	R 1	Stimulus
+750.930	0.000	antisaccade_negative	S 30	Stimulus
 751.756	0.000	feedback_window_negative	S 34	Stimulus
 752.742	0.000	black_screen_negative	S 35	Stimulus
-754.496	0.000	trial_start	S 1	Stimulus
+754.496	0.000	S 1	S 1	Stimulus
 754.644	0.000	fixation_neutral	S 11	Stimulus
 755.980	0.000	overlap_neutral	S 12	Stimulus
-756.204	0.000	antisaccade_target_neutral	S 10	Stimulus
+756.204	0.000	antisaccade_neutral	S 10	Stimulus
 757.030	0.000	feedback_window_neutral	S 14	Stimulus
-757.488	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-759.250	0.000	trial_start	S 1	Stimulus
+757.488	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+759.250	0.000	S 1	S 1	Stimulus
 759.396	0.000	fixation_positive	S 21	Stimulus
 760.128	0.000	overlap_positive	S 22	Stimulus
-760.352	0.000	antisaccade_target_positive	S 20	Stimulus
+760.352	0.000	antisaccade_positive	S 20	Stimulus
 761.178	0.000	feedback_window_positive	S 24	Stimulus
 761.672	0.000	black_screen_positive	S 25	Stimulus
-763.436	0.000	trial_start	S 1	Stimulus
+763.436	0.000	S 1	S 1	Stimulus
 763.582	0.000	fixation_neutral	S 11	Stimulus
 764.516	0.000	overlap_neutral	S 12	Stimulus
-764.740	0.000	antisaccade_target_neutral	S 10	Stimulus
+764.740	0.000	antisaccade_neutral	S 10	Stimulus
 765.566	0.000	feedback_window_neutral	S 14	Stimulus
-765.934	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-767.690	0.000	trial_start	S 1	Stimulus
+765.934	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+767.690	0.000	S 1	S 1	Stimulus
 767.808	0.000	fixation_negative	S 31	Stimulus
-768.834	0.000	participant_response_R1	R 1	Stimulus
-769.060	0.000	antisaccade_target_negative	S 30	Stimulus
+768.834	0.000	R 1	R 1	Stimulus
+769.060	0.000	antisaccade_negative	S 30	Stimulus
 769.890	0.000	feedback_window_negative	S 34	Stimulus
 769.944	0.000	black_screen_negative	S 35	Stimulus
-771.714	0.000	trial_start	S 1	Stimulus
+771.714	0.000	S 1	S 1	Stimulus
 771.858	0.000	fixation_neutral	S 11	Stimulus
 772.692	0.000	overlap_neutral	S 12	Stimulus
-772.928	0.000	antisaccade_target_neutral	S 10	Stimulus
+772.928	0.000	antisaccade_neutral	S 10	Stimulus
 773.764	0.000	feedback_window_neutral	S 14	Stimulus
-774.920	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-776.686	0.000	trial_start	S 1	Stimulus
+774.920	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+776.686	0.000	S 1	S 1	Stimulus
 776.810	0.000	fixation_neutral	S 11	Stimulus
 777.738	0.000	overlap_neutral	S 12	Stimulus
-777.966	0.000	antisaccade_target_neutral	S 10	Stimulus
+777.966	0.000	antisaccade_neutral	S 10	Stimulus
 778.800	0.000	feedback_window_neutral	S 14	Stimulus
-779.336	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-780.984	0.000	participant_response_R3	R 3	Stimulus
-780.984	0.000	neutral_marker_S16	S 16	Stimulus
-783.130	0.000	participant_response_R3	R 3	Stimulus
+779.336	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+780.984	0.000	R 3	R 3	Stimulus
+780.984	0.000	S 16	S 16	Stimulus
+783.130	0.000	R 3	R 3	Stimulus
 783.130	0.000	fixation_negative	S 31	Stimulus
-1206.246	0.000	trial_start	S 1	Stimulus
+1206.246	0.000	S 1	S 1	Stimulus
 1206.378	0.000	fixation_negative	S 31	Stimulus
-1207.110	0.000	participant_response_R1	R 1	Stimulus
-1207.336	0.000	antisaccade_target_negative	S 30	Stimulus
+1207.110	0.000	R 1	R 1	Stimulus
+1207.336	0.000	antisaccade_negative	S 30	Stimulus
 1208.160	0.000	feedback_window_negative	S 34	Stimulus
 1208.626	0.000	black_screen_negative	S 35	Stimulus
-1210.398	0.000	trial_start	S 1	Stimulus
+1210.398	0.000	S 1	S 1	Stimulus
 1210.552	0.000	fixation_neutral	S 11	Stimulus
 1211.678	0.000	overlap_neutral	S 12	Stimulus
-1211.902	0.000	antisaccade_target_neutral	S 10	Stimulus
+1211.902	0.000	antisaccade_neutral	S 10	Stimulus
 1212.730	0.000	feedback_window_neutral	S 14	Stimulus
-1213.178	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1214.960	0.000	trial_start	S 1	Stimulus
+1213.178	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1214.960	0.000	S 1	S 1	Stimulus
 1215.090	0.000	fixation_positive	S 21	Stimulus
 1216.016	0.000	overlap_positive	S 22	Stimulus
-1216.244	0.000	antisaccade_target_positive	S 20	Stimulus
+1216.244	0.000	antisaccade_positive	S 20	Stimulus
 1217.080	0.000	feedback_window_positive	S 24	Stimulus
 1217.188	0.000	black_screen_positive	S 25	Stimulus
-1218.958	0.000	trial_start	S 1	Stimulus
+1218.958	0.000	S 1	S 1	Stimulus
 1219.108	0.000	fixation_neutral	S 11	Stimulus
 1219.946	0.000	overlap_neutral	S 12	Stimulus
-1220.182	0.000	antisaccade_target_neutral	S 10	Stimulus
+1220.182	0.000	antisaccade_neutral	S 10	Stimulus
 1221.000	0.000	feedback_window_neutral	S 14	Stimulus
-1221.220	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1222.988	0.000	trial_start	S 1	Stimulus
+1221.220	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1222.988	0.000	S 1	S 1	Stimulus
 1223.138	0.000	fixation_neutral	S 11	Stimulus
 1224.368	0.000	overlap_neutral	S 12	Stimulus
-1224.600	0.000	antisaccade_target_neutral	S 10	Stimulus
+1224.600	0.000	antisaccade_neutral	S 10	Stimulus
 1225.436	0.000	feedback_window_neutral	S 14	Stimulus
-1225.642	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1227.396	0.000	trial_start	S 1	Stimulus
+1225.642	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1227.396	0.000	S 1	S 1	Stimulus
 1227.526	0.000	fixation_positive	S 21	Stimulus
 1228.852	0.000	overlap_positive	S 22	Stimulus
-1229.080	0.000	antisaccade_target_positive	S 20	Stimulus
+1229.080	0.000	antisaccade_positive	S 20	Stimulus
 1229.914	0.000	feedback_window_positive	S 24	Stimulus
 1230.210	0.000	black_screen_positive	S 25	Stimulus
-1231.974	0.000	trial_start	S 1	Stimulus
+1231.974	0.000	S 1	S 1	Stimulus
 1232.122	0.000	fixation_neutral	S 11	Stimulus
 1233.660	0.000	overlap_neutral	S 12	Stimulus
-1233.884	0.000	antisaccade_target_neutral	S 10	Stimulus
+1233.884	0.000	antisaccade_neutral	S 10	Stimulus
 1234.708	0.000	feedback_window_neutral	S 14	Stimulus
-1234.994	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1236.758	0.000	trial_start	S 1	Stimulus
+1234.994	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1236.758	0.000	S 1	S 1	Stimulus
 1236.902	0.000	fixation_negative	S 31	Stimulus
-1237.628	0.000	participant_response_R1	R 1	Stimulus
-1237.854	0.000	antisaccade_target_negative	S 30	Stimulus
+1237.628	0.000	R 1	R 1	Stimulus
+1237.854	0.000	antisaccade_negative	S 30	Stimulus
 1238.680	0.000	feedback_window_negative	S 34	Stimulus
 1239.954	0.000	black_screen_negative	S 35	Stimulus
-1241.716	0.000	trial_start	S 1	Stimulus
+1241.716	0.000	S 1	S 1	Stimulus
 1241.836	0.000	fixation_neutral	S 11	Stimulus
 1242.660	0.000	overlap_neutral	S 12	Stimulus
-1242.886	0.000	antisaccade_target_neutral	S 10	Stimulus
+1242.886	0.000	antisaccade_neutral	S 10	Stimulus
 1243.716	0.000	feedback_window_neutral	S 14	Stimulus
-1244.500	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1246.252	0.000	trial_start	S 1	Stimulus
+1244.500	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1246.252	0.000	S 1	S 1	Stimulus
 1246.380	0.000	fixation_neutral	S 11	Stimulus
 1247.506	0.000	overlap_neutral	S 12	Stimulus
-1247.732	0.000	antisaccade_target_neutral	S 10	Stimulus
+1247.732	0.000	antisaccade_neutral	S 10	Stimulus
 1248.566	0.000	feedback_window_neutral	S 14	Stimulus
-1248.852	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1250.626	0.000	trial_start	S 1	Stimulus
+1248.852	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1250.626	0.000	S 1	S 1	Stimulus
 1250.754	0.000	fixation_negative	S 31	Stimulus
-1251.680	0.000	participant_response_R1	R 1	Stimulus
-1251.906	0.000	antisaccade_target_negative	S 30	Stimulus
+1251.680	0.000	R 1	R 1	Stimulus
+1251.906	0.000	antisaccade_negative	S 30	Stimulus
 1252.740	0.000	feedback_window_negative	S 34	Stimulus
 1253.330	0.000	black_screen_negative	S 35	Stimulus
-1255.078	0.000	trial_start	S 1	Stimulus
+1255.078	0.000	S 1	S 1	Stimulus
 1255.230	0.000	fixation_neutral	S 11	Stimulus
 1256.768	0.000	overlap_neutral	S 12	Stimulus
-1256.992	0.000	antisaccade_target_neutral	S 10	Stimulus
+1256.992	0.000	antisaccade_neutral	S 10	Stimulus
 1257.818	0.000	feedback_window_neutral	S 14	Stimulus
-1258.250	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1260.018	0.000	trial_start	S 1	Stimulus
+1258.250	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1260.018	0.000	S 1	S 1	Stimulus
 1260.174	0.000	fixation_positive	S 21	Stimulus
 1261.302	0.000	overlap_positive	S 22	Stimulus
-1261.526	0.000	antisaccade_target_positive	S 20	Stimulus
+1261.526	0.000	antisaccade_positive	S 20	Stimulus
 1262.354	0.000	feedback_window_positive	S 24	Stimulus
 1262.668	0.000	black_screen_positive	S 25	Stimulus
-1264.434	0.000	trial_start	S 1	Stimulus
+1264.434	0.000	S 1	S 1	Stimulus
 1264.584	0.000	fixation_neutral	S 11	Stimulus
 1265.306	0.000	overlap_neutral	S 12	Stimulus
-1265.530	0.000	antisaccade_target_neutral	S 10	Stimulus
+1265.530	0.000	antisaccade_neutral	S 10	Stimulus
 1266.358	0.000	feedback_window_neutral	S 14	Stimulus
-1266.444	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1268.192	0.000	trial_start	S 1	Stimulus
+1266.444	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1268.192	0.000	S 1	S 1	Stimulus
 1268.320	0.000	fixation_neutral	S 11	Stimulus
 1269.246	0.000	overlap_neutral	S 12	Stimulus
-1269.474	0.000	antisaccade_target_neutral	S 10	Stimulus
+1269.474	0.000	antisaccade_neutral	S 10	Stimulus
 1270.310	0.000	feedback_window_neutral	S 14	Stimulus
-1270.564	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1272.326	0.000	trial_start	S 1	Stimulus
+1270.564	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1272.326	0.000	S 1	S 1	Stimulus
 1272.458	0.000	fixation_neutral	S 11	Stimulus
 1273.992	0.000	overlap_neutral	S 12	Stimulus
-1274.216	0.000	antisaccade_target_neutral	S 10	Stimulus
+1274.216	0.000	antisaccade_neutral	S 10	Stimulus
 1275.044	0.000	feedback_window_neutral	S 14	Stimulus
-1275.412	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1277.162	0.000	trial_start	S 1	Stimulus
+1275.412	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1277.162	0.000	S 1	S 1	Stimulus
 1277.286	0.000	fixation_negative	S 31	Stimulus
-1278.214	0.000	participant_response_R1	R 1	Stimulus
-1278.442	0.000	antisaccade_target_negative	S 30	Stimulus
+1278.214	0.000	R 1	R 1	Stimulus
+1278.442	0.000	antisaccade_negative	S 30	Stimulus
 1279.276	0.000	feedback_window_negative	S 34	Stimulus
 1279.516	0.000	black_screen_negative	S 35	Stimulus
-1281.274	0.000	trial_start	S 1	Stimulus
+1281.274	0.000	S 1	S 1	Stimulus
 1281.404	0.000	fixation_neutral	S 11	Stimulus
 1282.530	0.000	overlap_neutral	S 12	Stimulus
-1282.758	0.000	antisaccade_target_neutral	S 10	Stimulus
+1282.758	0.000	antisaccade_neutral	S 10	Stimulus
 1283.592	0.000	feedback_window_neutral	S 14	Stimulus
-1284.588	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1286.356	0.000	trial_start	S 1	Stimulus
+1284.588	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1286.356	0.000	S 1	S 1	Stimulus
 1286.512	0.000	fixation_positive	S 21	Stimulus
 1287.238	0.000	overlap_positive	S 22	Stimulus
-1287.462	0.000	antisaccade_target_positive	S 20	Stimulus
+1287.462	0.000	antisaccade_positive	S 20	Stimulus
 1288.292	0.000	feedback_window_positive	S 24	Stimulus
 1289.084	0.000	black_screen_positive	S 25	Stimulus
-1290.848	0.000	trial_start	S 1	Stimulus
+1290.848	0.000	S 1	S 1	Stimulus
 1290.974	0.000	fixation_neutral	S 11	Stimulus
 1291.900	0.000	overlap_neutral	S 12	Stimulus
-1292.128	0.000	antisaccade_cue_neutral_17	S 17	Stimulus
+1292.128	0.000	S 17	S 17	Stimulus
 1292.962	0.000	feedback_window_neutral	S 14	Stimulus
-1293.548	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1295.322	0.000	trial_start	S 1	Stimulus
+1293.548	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1295.322	0.000	S 1	S 1	Stimulus
 1295.470	0.000	fixation_neutral	S 11	Stimulus
 1296.690	0.000	overlap_neutral	S 12	Stimulus
-1296.914	0.000	antisaccade_target_neutral	S 10	Stimulus
+1296.914	0.000	antisaccade_neutral	S 10	Stimulus
 1297.740	0.000	feedback_window_neutral	S 14	Stimulus
-1297.966	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1299.716	0.000	trial_start	S 1	Stimulus
+1297.966	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1299.716	0.000	S 1	S 1	Stimulus
 1299.862	0.000	fixation_negative	S 31	Stimulus
-1301.398	0.000	participant_response_R1	R 1	Stimulus
-1301.624	0.000	antisaccade_target_negative	S 30	Stimulus
+1301.398	0.000	R 1	R 1	Stimulus
+1301.624	0.000	antisaccade_negative	S 30	Stimulus
 1302.450	0.000	feedback_window_negative	S 34	Stimulus
 1302.700	0.000	black_screen_negative	S 35	Stimulus
-1304.464	0.000	trial_start	S 1	Stimulus
+1304.464	0.000	S 1	S 1	Stimulus
 1304.592	0.000	fixation_neutral	S 11	Stimulus
 1305.526	0.000	overlap_neutral	S 12	Stimulus
-1305.750	0.000	antisaccade_target_neutral	S 10	Stimulus
+1305.750	0.000	antisaccade_neutral	S 10	Stimulus
 1306.576	0.000	feedback_window_neutral	S 14	Stimulus
-1306.846	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1308.616	0.000	trial_start	S 1	Stimulus
+1306.846	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1308.616	0.000	S 1	S 1	Stimulus
 1308.758	0.000	fixation_positive	S 21	Stimulus
 1309.596	0.000	overlap_positive	S 22	Stimulus
-1309.832	0.000	antisaccade_target_positive	S 20	Stimulus
+1309.832	0.000	antisaccade_positive	S 20	Stimulus
 1310.670	0.000	feedback_window_positive	S 24	Stimulus
 1310.932	0.000	black_screen_positive	S 25	Stimulus
-1312.690	0.000	trial_start	S 1	Stimulus
+1312.690	0.000	S 1	S 1	Stimulus
 1312.840	0.000	fixation_neutral	S 11	Stimulus
 1314.376	0.000	overlap_neutral	S 12	Stimulus
-1314.602	0.000	antisaccade_target_neutral	S 10	Stimulus
+1314.602	0.000	antisaccade_neutral	S 10	Stimulus
 1315.428	0.000	feedback_window_neutral	S 14	Stimulus
-1315.932	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1317.686	0.000	trial_start	S 1	Stimulus
+1315.932	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1317.686	0.000	S 1	S 1	Stimulus
 1317.832	0.000	fixation_negative	S 31	Stimulus
-1318.768	0.000	participant_response_R1	R 1	Stimulus
-1318.992	0.000	antisaccade_target_negative	S 30	Stimulus
+1318.768	0.000	R 1	R 1	Stimulus
+1318.992	0.000	antisaccade_negative	S 30	Stimulus
 1319.818	0.000	feedback_window_negative	S 34	Stimulus
 1320.156	0.000	black_screen_negative	S 35	Stimulus
-1321.912	0.000	trial_start	S 1	Stimulus
+1321.912	0.000	S 1	S 1	Stimulus
 1322.042	0.000	fixation_neutral	S 11	Stimulus
 1322.774	0.000	overlap_neutral	S 12	Stimulus
-1322.998	0.000	antisaccade_target_neutral	S 10	Stimulus
+1322.998	0.000	antisaccade_neutral	S 10	Stimulus
 1323.826	0.000	feedback_window_neutral	S 14	Stimulus
-1324.460	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1326.218	0.000	trial_start	S 1	Stimulus
+1324.460	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1326.218	0.000	S 1	S 1	Stimulus
 1326.364	0.000	fixation_neutral	S 11	Stimulus
 1327.382	0.000	overlap_neutral	S 12	Stimulus
-1327.606	0.000	antisaccade_target_neutral	S 10	Stimulus
+1327.606	0.000	antisaccade_neutral	S 10	Stimulus
 1328.432	0.000	feedback_window_neutral	S 14	Stimulus
-1328.814	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1330.570	0.000	trial_start	S 1	Stimulus
+1328.814	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1330.570	0.000	S 1	S 1	Stimulus
 1330.716	0.000	fixation_positive	S 21	Stimulus
 1331.652	0.000	overlap_positive	S 22	Stimulus
-1331.876	0.000	antisaccade_target_positive	S 20	Stimulus
+1331.876	0.000	antisaccade_positive	S 20	Stimulus
 1332.700	0.000	feedback_window_positive	S 24	Stimulus
 1332.942	0.000	black_screen_positive	S 25	Stimulus
-1334.694	0.000	trial_start	S 1	Stimulus
+1334.694	0.000	S 1	S 1	Stimulus
 1334.820	0.000	fixation_neutral	S 11	Stimulus
 1336.246	0.000	overlap_neutral	S 12	Stimulus
-1336.472	0.000	antisaccade_target_neutral	S 10	Stimulus
+1336.472	0.000	antisaccade_neutral	S 10	Stimulus
 1337.302	0.000	feedback_window_neutral	S 14	Stimulus
-1337.868	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1339.642	0.000	trial_start	S 1	Stimulus
+1337.868	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1339.642	0.000	S 1	S 1	Stimulus
 1339.770	0.000	fixation_neutral	S 11	Stimulus
 1340.702	0.000	overlap_neutral	S 12	Stimulus
-1340.928	0.000	antisaccade_target_neutral	S 10	Stimulus
+1340.928	0.000	antisaccade_neutral	S 10	Stimulus
 1341.754	0.000	feedback_window_neutral	S 14	Stimulus
-1341.788	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1343.548	0.000	trial_start	S 1	Stimulus
+1341.788	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1343.548	0.000	S 1	S 1	Stimulus
 1343.676	0.000	fixation_positive	S 21	Stimulus
 1344.402	0.000	overlap_positive	S 22	Stimulus
-1344.630	0.000	antisaccade_target_positive	S 20	Stimulus
+1344.630	0.000	antisaccade_positive	S 20	Stimulus
 1345.466	0.000	feedback_window_positive	S 24	Stimulus
 1345.726	0.000	black_screen_positive	S 25	Stimulus
-1347.486	0.000	trial_start	S 1	Stimulus
+1347.486	0.000	S 1	S 1	Stimulus
 1347.614	0.000	fixation_neutral	S 11	Stimulus
 1348.848	0.000	overlap_neutral	S 12	Stimulus
-1349.080	0.000	antisaccade_target_neutral	S 10	Stimulus
+1349.080	0.000	antisaccade_neutral	S 10	Stimulus
 1349.916	0.000	feedback_window_neutral	S 14	Stimulus
-1350.150	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1351.918	0.000	trial_start	S 1	Stimulus
+1350.150	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1351.918	0.000	S 1	S 1	Stimulus
 1352.042	0.000	fixation_negative	S 31	Stimulus
-1352.968	0.000	participant_response_R1	R 1	Stimulus
-1353.196	0.000	antisaccade_target_negative	S 30	Stimulus
+1352.968	0.000	R 1	R 1	Stimulus
+1353.196	0.000	antisaccade_negative	S 30	Stimulus
 1354.030	0.000	feedback_window_negative	S 34	Stimulus
 1354.358	0.000	black_screen_negative	S 35	Stimulus
-1356.128	0.000	trial_start	S 1	Stimulus
+1356.128	0.000	S 1	S 1	Stimulus
 1356.256	0.000	fixation_neutral	S 11	Stimulus
 1357.782	0.000	overlap_neutral	S 12	Stimulus
-1358.008	0.000	antisaccade_cue_neutral_13	S 13	Stimulus
+1358.008	0.000	S 13	S 13	Stimulus
 1358.842	0.000	feedback_window_neutral	S 14	Stimulus
-1358.934	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1360.698	0.000	trial_start	S 1	Stimulus
+1358.934	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1360.698	0.000	S 1	S 1	Stimulus
 1360.852	0.000	fixation_neutral	S 11	Stimulus
 1361.786	0.000	overlap_neutral	S 12	Stimulus
-1362.012	0.000	antisaccade_target_neutral	S 10	Stimulus
+1362.012	0.000	antisaccade_neutral	S 10	Stimulus
 1362.838	0.000	feedback_window_neutral	S 14	Stimulus
-1363.046	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1364.810	0.000	trial_start	S 1	Stimulus
+1363.046	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1364.810	0.000	S 1	S 1	Stimulus
 1364.940	0.000	fixation_neutral	S 11	Stimulus
 1366.374	0.000	overlap_neutral	S 12	Stimulus
-1366.606	0.000	antisaccade_target_neutral	S 10	Stimulus
+1366.606	0.000	antisaccade_neutral	S 10	Stimulus
 1367.442	0.000	feedback_window_neutral	S 14	Stimulus
-1367.534	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1369.304	0.000	trial_start	S 1	Stimulus
+1367.534	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1369.304	0.000	S 1	S 1	Stimulus
 1369.452	0.000	fixation_negative	S 31	Stimulus
-1370.286	0.000	participant_response_R1	R 1	Stimulus
-1370.520	0.000	antisaccade_target_negative	S 30	Stimulus
+1370.286	0.000	R 1	R 1	Stimulus
+1370.520	0.000	antisaccade_negative	S 30	Stimulus
 1371.358	0.000	feedback_window_negative	S 34	Stimulus
 1371.462	0.000	black_screen_negative	S 35	Stimulus
-1373.218	0.000	trial_start	S 1	Stimulus
+1373.218	0.000	S 1	S 1	Stimulus
 1373.348	0.000	fixation_neutral	S 11	Stimulus
 1374.478	0.000	overlap_neutral	S 12	Stimulus
-1374.704	0.000	antisaccade_target_neutral	S 10	Stimulus
+1374.704	0.000	antisaccade_neutral	S 10	Stimulus
 1375.528	0.000	feedback_window_neutral	S 14	Stimulus
-1375.664	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1377.428	0.000	trial_start	S 1	Stimulus
+1375.664	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1377.428	0.000	S 1	S 1	Stimulus
 1377.572	0.000	fixation_positive	S 21	Stimulus
 1378.506	0.000	overlap_positive	S 22	Stimulus
-1378.732	0.000	antisaccade_target_positive	S 20	Stimulus
+1378.732	0.000	antisaccade_positive	S 20	Stimulus
 1379.558	0.000	feedback_window_positive	S 24	Stimulus
 1379.800	0.000	black_screen_positive	S 25	Stimulus
-1381.552	0.000	trial_start	S 1	Stimulus
+1381.552	0.000	S 1	S 1	Stimulus
 1381.678	0.000	fixation_neutral	S 11	Stimulus
 1382.404	0.000	overlap_neutral	S 12	Stimulus
-1382.634	0.000	antisaccade_target_neutral	S 10	Stimulus
+1382.634	0.000	antisaccade_neutral	S 10	Stimulus
 1383.468	0.000	feedback_window_neutral	S 14	Stimulus
-1383.654	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1385.406	0.000	trial_start	S 1	Stimulus
+1383.654	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1385.406	0.000	S 1	S 1	Stimulus
 1385.534	0.000	fixation_neutral	S 11	Stimulus
 1387.058	0.000	overlap_neutral	S 12	Stimulus
-1387.284	0.000	antisaccade_target_neutral	S 10	Stimulus
+1387.284	0.000	antisaccade_neutral	S 10	Stimulus
 1388.118	0.000	feedback_window_neutral	S 14	Stimulus
-1388.392	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1390.158	0.000	trial_start	S 1	Stimulus
+1388.392	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1390.158	0.000	S 1	S 1	Stimulus
 1390.284	0.000	fixation_negative	S 31	Stimulus
-1391.212	0.000	participant_response_R1	R 1	Stimulus
-1391.440	0.000	antisaccade_target_negative	S 30	Stimulus
+1391.212	0.000	R 1	R 1	Stimulus
+1391.440	0.000	antisaccade_negative	S 30	Stimulus
 1392.274	0.000	feedback_window_negative	S 34	Stimulus
 1392.464	0.000	black_screen_negative	S 35	Stimulus
-1394.212	0.000	trial_start	S 1	Stimulus
+1394.212	0.000	S 1	S 1	Stimulus
 1394.364	0.000	fixation_neutral	S 11	Stimulus
 1395.198	0.000	overlap_neutral	S 12	Stimulus
-1395.432	0.000	antisaccade_target_neutral	S 10	Stimulus
+1395.432	0.000	antisaccade_neutral	S 10	Stimulus
 1396.270	0.000	feedback_window_neutral	S 14	Stimulus
-1396.590	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1398.352	0.000	trial_start	S 1	Stimulus
+1396.590	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1398.352	0.000	S 1	S 1	Stimulus
 1398.480	0.000	fixation_positive	S 21	Stimulus
 1399.406	0.000	overlap_positive	S 22	Stimulus
-1399.634	0.000	antisaccade_target_positive	S 20	Stimulus
+1399.634	0.000	antisaccade_positive	S 20	Stimulus
 1400.470	0.000	feedback_window_positive	S 24	Stimulus
 1400.798	0.000	black_screen_positive	S 25	Stimulus
-1402.548	0.000	trial_start	S 1	Stimulus
+1402.548	0.000	S 1	S 1	Stimulus
 1402.676	0.000	fixation_neutral	S 11	Stimulus
 1404.204	0.000	overlap_neutral	S 12	Stimulus
-1404.432	0.000	antisaccade_target_neutral	S 10	Stimulus
+1404.432	0.000	antisaccade_neutral	S 10	Stimulus
 1405.266	0.000	feedback_window_neutral	S 14	Stimulus
-1405.438	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1407.182	0.000	trial_start	S 1	Stimulus
+1405.438	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1407.182	0.000	S 1	S 1	Stimulus
 1407.314	0.000	fixation_neutral	S 11	Stimulus
 1408.140	0.000	overlap_neutral	S 12	Stimulus
-1408.364	0.000	antisaccade_target_neutral	S 10	Stimulus
+1408.364	0.000	antisaccade_neutral	S 10	Stimulus
 1409.194	0.000	feedback_window_neutral	S 14	Stimulus
-1409.582	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1411.334	0.000	trial_start	S 1	Stimulus
+1409.582	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1411.334	0.000	S 1	S 1	Stimulus
 1411.484	0.000	fixation_negative	S 31	Stimulus
-1412.418	0.000	participant_response_R1	R 1	Stimulus
-1412.644	0.000	antisaccade_target_negative	S 30	Stimulus
+1412.418	0.000	R 1	R 1	Stimulus
+1412.644	0.000	antisaccade_negative	S 30	Stimulus
 1413.470	0.000	feedback_window_negative	S 34	Stimulus
 1413.846	0.000	black_screen_negative	S 35	Stimulus
-1415.604	0.000	trial_start	S 1	Stimulus
+1415.604	0.000	S 1	S 1	Stimulus
 1415.752	0.000	fixation_neutral	S 11	Stimulus
 1416.888	0.000	overlap_neutral	S 12	Stimulus
-1417.114	0.000	antisaccade_target_neutral	S 10	Stimulus
+1417.114	0.000	antisaccade_neutral	S 10	Stimulus
 1417.940	0.000	feedback_window_neutral	S 14	Stimulus
-1418.368	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1420.114	0.000	trial_start	S 1	Stimulus
+1418.368	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1420.114	0.000	S 1	S 1	Stimulus
 1420.266	0.000	fixation_neutral	S 11	Stimulus
 1421.500	0.000	overlap_neutral	S 12	Stimulus
-1421.734	0.000	antisaccade_cue_neutral_13	S 13	Stimulus
+1421.734	0.000	S 13	S 13	Stimulus
 1422.572	0.000	feedback_window_neutral	S 14	Stimulus
-1422.992	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1424.756	0.000	trial_start	S 1	Stimulus
+1422.992	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1424.756	0.000	S 1	S 1	Stimulus
 1424.904	0.000	fixation_positive	S 21	Stimulus
 1425.640	0.000	overlap_positive	S 22	Stimulus
-1425.864	0.000	antisaccade_target_positive	S 20	Stimulus
+1425.864	0.000	antisaccade_positive	S 20	Stimulus
 1426.692	0.000	feedback_window_positive	S 24	Stimulus
 1427.048	0.000	black_screen_positive	S 25	Stimulus
-1428.806	0.000	trial_start	S 1	Stimulus
+1428.806	0.000	S 1	S 1	Stimulus
 1428.932	0.000	fixation_neutral	S 11	Stimulus
 1429.858	0.000	overlap_neutral	S 12	Stimulus
-1430.086	0.000	antisaccade_target_neutral	S 10	Stimulus
+1430.086	0.000	antisaccade_neutral	S 10	Stimulus
 1430.920	0.000	feedback_window_neutral	S 14	Stimulus
-1431.294	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1433.062	0.000	trial_start	S 1	Stimulus
+1431.294	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1433.062	0.000	S 1	S 1	Stimulus
 1433.210	0.000	fixation_negative	S 31	Stimulus
-1434.446	0.000	participant_response_R1	R 1	Stimulus
-1434.680	0.000	antisaccade_target_negative	S 30	Stimulus
+1434.446	0.000	R 1	R 1	Stimulus
+1434.680	0.000	antisaccade_negative	S 30	Stimulus
 1435.498	0.000	feedback_window_negative	S 34	Stimulus
 1435.742	0.000	black_screen_negative	S 35	Stimulus
-1437.508	0.000	trial_start	S 1	Stimulus
+1437.508	0.000	S 1	S 1	Stimulus
 1437.626	0.000	fixation_neutral	S 11	Stimulus
 1438.550	0.000	overlap_neutral	S 12	Stimulus
-1438.778	0.000	antisaccade_target_neutral	S 10	Stimulus
+1438.778	0.000	antisaccade_neutral	S 10	Stimulus
 1439.612	0.000	feedback_window_neutral	S 14	Stimulus
-1440.110	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1441.874	0.000	trial_start	S 1	Stimulus
+1440.110	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1441.874	0.000	S 1	S 1	Stimulus
 1442.000	0.000	fixation_negative	S 31	Stimulus
-1442.724	0.000	participant_response_R1	R 1	Stimulus
-1442.950	0.000	antisaccade_target_negative	S 30	Stimulus
+1442.724	0.000	R 1	R 1	Stimulus
+1442.950	0.000	antisaccade_negative	S 30	Stimulus
 1443.782	0.000	feedback_window_negative	S 34	Stimulus
 1444.110	0.000	black_screen_negative	S 35	Stimulus
-1445.878	0.000	trial_start	S 1	Stimulus
+1445.878	0.000	S 1	S 1	Stimulus
 1446.032	0.000	fixation_neutral	S 11	Stimulus
 1447.568	0.000	overlap_neutral	S 12	Stimulus
-1447.792	0.000	antisaccade_target_neutral	S 10	Stimulus
+1447.792	0.000	antisaccade_neutral	S 10	Stimulus
 1448.618	0.000	feedback_window_neutral	S 14	Stimulus
-1448.784	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1450.550	0.000	trial_start	S 1	Stimulus
+1448.784	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1450.550	0.000	S 1	S 1	Stimulus
 1450.702	0.000	fixation_neutral	S 11	Stimulus
 1451.536	0.000	overlap_neutral	S 12	Stimulus
-1451.770	0.000	antisaccade_target_neutral	S 10	Stimulus
+1451.770	0.000	antisaccade_neutral	S 10	Stimulus
 1452.608	0.000	feedback_window_neutral	S 14	Stimulus
-1452.880	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1454.626	0.000	trial_start	S 1	Stimulus
+1452.880	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1454.626	0.000	S 1	S 1	Stimulus
 1454.780	0.000	fixation_neutral	S 11	Stimulus
 1456.114	0.000	overlap_neutral	S 12	Stimulus
-1456.340	0.000	antisaccade_target_neutral	S 10	Stimulus
+1456.340	0.000	antisaccade_neutral	S 10	Stimulus
 1457.166	0.000	feedback_window_neutral	S 14	Stimulus
-1457.186	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1458.962	0.000	trial_start	S 1	Stimulus
+1457.186	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1458.962	0.000	S 1	S 1	Stimulus
 1459.108	0.000	fixation_positive	S 21	Stimulus
 1460.526	0.000	overlap_positive	S 22	Stimulus
-1460.752	0.000	antisaccade_target_positive	S 20	Stimulus
+1460.752	0.000	antisaccade_positive	S 20	Stimulus
 1461.578	0.000	feedback_window_positive	S 24	Stimulus
 1461.608	0.000	black_screen_positive	S 25	Stimulus
-1463.372	0.000	trial_start	S 1	Stimulus
+1463.372	0.000	S 1	S 1	Stimulus
 1463.518	0.000	fixation_neutral	S 11	Stimulus
 1464.256	0.000	overlap_neutral	S 12	Stimulus
-1464.482	0.000	antisaccade_target_neutral	S 10	Stimulus
+1464.482	0.000	antisaccade_neutral	S 10	Stimulus
 1465.308	0.000	feedback_window_neutral	S 14	Stimulus
-1465.504	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1467.264	0.000	trial_start	S 1	Stimulus
+1465.504	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1467.264	0.000	S 1	S 1	Stimulus
 1467.420	0.000	fixation_negative	S 31	Stimulus
-1468.246	0.000	participant_response_R1	R 1	Stimulus
-1468.476	0.000	antisaccade_target_negative	S 30	Stimulus
+1468.246	0.000	R 1	R 1	Stimulus
+1468.476	0.000	antisaccade_negative	S 30	Stimulus
 1469.314	0.000	feedback_window_negative	S 34	Stimulus
 1470.242	0.000	black_screen_negative	S 35	Stimulus
-1472.018	0.000	trial_start	S 1	Stimulus
+1472.018	0.000	S 1	S 1	Stimulus
 1472.166	0.000	fixation_neutral	S 11	Stimulus
 1473.602	0.000	overlap_neutral	S 12	Stimulus
-1473.834	0.000	antisaccade_target_neutral	S 10	Stimulus
+1473.834	0.000	antisaccade_neutral	S 10	Stimulus
 1474.672	0.000	feedback_window_neutral	S 14	Stimulus
-1475.120	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1476.894	0.000	trial_start	S 1	Stimulus
+1475.120	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1476.894	0.000	S 1	S 1	Stimulus
 1477.022	0.000	fixation_positive	S 21	Stimulus
 1477.754	0.000	overlap_positive	S 22	Stimulus
-1477.978	0.000	antisaccade_target_positive	S 20	Stimulus
+1477.978	0.000	antisaccade_positive	S 20	Stimulus
 1478.804	0.000	feedback_window_positive	S 24	Stimulus
 1479.098	0.000	black_screen_positive	S 25	Stimulus
-1480.858	0.000	trial_start	S 1	Stimulus
+1480.858	0.000	S 1	S 1	Stimulus
 1480.984	0.000	fixation_neutral	S 11	Stimulus
 1482.318	0.000	overlap_neutral	S 12	Stimulus
-1482.542	0.000	antisaccade_target_neutral	S 10	Stimulus
+1482.542	0.000	antisaccade_neutral	S 10	Stimulus
 1483.368	0.000	feedback_window_neutral	S 14	Stimulus
-1483.514	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1485.280	0.000	trial_start	S 1	Stimulus
+1483.514	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1485.280	0.000	S 1	S 1	Stimulus
 1485.408	0.000	fixation_neutral	S 11	Stimulus
 1486.334	0.000	overlap_neutral	S 12	Stimulus
-1486.562	0.000	antisaccade_target_neutral	S 10	Stimulus
+1486.562	0.000	antisaccade_neutral	S 10	Stimulus
 1487.396	0.000	feedback_window_neutral	S 14	Stimulus
-1487.560	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1489.320	0.000	trial_start	S 1	Stimulus
+1487.560	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1489.320	0.000	S 1	S 1	Stimulus
 1489.444	0.000	fixation_negative	S 31	Stimulus
-1490.170	0.000	participant_response_R1	R 1	Stimulus
-1490.398	0.000	antisaccade_target_negative	S 30	Stimulus
+1490.170	0.000	R 1	R 1	Stimulus
+1490.398	0.000	antisaccade_negative	S 30	Stimulus
 1491.232	0.000	feedback_window_negative	S 34	Stimulus
 1491.376	0.000	black_screen_negative	S 35	Stimulus
-1493.134	0.000	trial_start	S 1	Stimulus
+1493.134	0.000	S 1	S 1	Stimulus
 1493.282	0.000	fixation_neutral	S 11	Stimulus
 1494.718	0.000	overlap_neutral	S 12	Stimulus
-1494.950	0.000	antisaccade_target_neutral	S 10	Stimulus
+1494.950	0.000	antisaccade_neutral	S 10	Stimulus
 1495.788	0.000	feedback_window_neutral	S 14	Stimulus
-1496.128	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1497.886	0.000	trial_start	S 1	Stimulus
+1496.128	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1497.886	0.000	S 1	S 1	Stimulus
 1498.040	0.000	fixation_neutral	S 11	Stimulus
 1498.974	0.000	overlap_neutral	S 12	Stimulus
-1499.200	0.000	antisaccade_target_neutral	S 10	Stimulus
+1499.200	0.000	antisaccade_neutral	S 10	Stimulus
 1500.026	0.000	feedback_window_neutral	S 14	Stimulus
-1500.138	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1501.902	0.000	trial_start	S 1	Stimulus
+1500.138	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1501.902	0.000	S 1	S 1	Stimulus
 1502.058	0.000	fixation_positive	S 21	Stimulus
 1502.884	0.000	overlap_positive	S 22	Stimulus
-1503.116	0.000	antisaccade_target_positive	S 20	Stimulus
+1503.116	0.000	antisaccade_positive	S 20	Stimulus
 1503.952	0.000	feedback_window_positive	S 24	Stimulus
 1504.266	0.000	black_screen_positive	S 25	Stimulus
-1506.032	0.000	trial_start	S 1	Stimulus
+1506.032	0.000	S 1	S 1	Stimulus
 1506.160	0.000	fixation_neutral	S 11	Stimulus
 1507.388	0.000	overlap_neutral	S 12	Stimulus
-1507.614	0.000	antisaccade_target_neutral	S 10	Stimulus
+1507.614	0.000	antisaccade_neutral	S 10	Stimulus
 1508.444	0.000	feedback_window_neutral	S 14	Stimulus
-1508.578	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1510.344	0.000	trial_start	S 1	Stimulus
+1508.578	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1510.344	0.000	S 1	S 1	Stimulus
 1510.492	0.000	fixation_positive	S 21	Stimulus
 1512.028	0.000	overlap_positive	S 22	Stimulus
-1512.252	0.000	antisaccade_target_positive	S 20	Stimulus
+1512.252	0.000	antisaccade_positive	S 20	Stimulus
 1513.078	0.000	feedback_window_positive	S 24	Stimulus
 1513.522	0.000	black_screen_positive	S 25	Stimulus
-1515.294	0.000	trial_start	S 1	Stimulus
+1515.294	0.000	S 1	S 1	Stimulus
 1515.422	0.000	fixation_neutral	S 11	Stimulus
 1516.354	0.000	overlap_neutral	S 12	Stimulus
-1516.580	0.000	antisaccade_target_neutral	S 10	Stimulus
+1516.580	0.000	antisaccade_neutral	S 10	Stimulus
 1517.406	0.000	feedback_window_neutral	S 14	Stimulus
-1518.160	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1519.924	0.000	trial_start	S 1	Stimulus
+1518.160	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1519.924	0.000	S 1	S 1	Stimulus
 1520.080	0.000	fixation_positive	S 21	Stimulus
 1520.806	0.000	overlap_positive	S 22	Stimulus
-1521.030	0.000	antisaccade_target_positive	S 20	Stimulus
+1521.030	0.000	antisaccade_positive	S 20	Stimulus
 1521.858	0.000	feedback_window_positive	S 24	Stimulus
 1523.322	0.000	black_screen_positive	S 25	Stimulus
-1525.100	0.000	trial_start	S 1	Stimulus
+1525.100	0.000	S 1	S 1	Stimulus
 1525.220	0.000	fixation_neutral	S 11	Stimulus
 1526.648	0.000	overlap_neutral	S 12	Stimulus
-1526.874	0.000	antisaccade_target_neutral	S 10	Stimulus
+1526.874	0.000	antisaccade_neutral	S 10	Stimulus
 1527.706	0.000	feedback_window_neutral	S 14	Stimulus
-1527.866	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1529.620	0.000	trial_start	S 1	Stimulus
+1527.866	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1529.620	0.000	S 1	S 1	Stimulus
 1529.752	0.000	fixation_neutral	S 11	Stimulus
 1530.578	0.000	overlap_neutral	S 12	Stimulus
-1530.802	0.000	antisaccade_target_neutral	S 10	Stimulus
+1530.802	0.000	antisaccade_neutral	S 10	Stimulus
 1531.634	0.000	feedback_window_neutral	S 14	Stimulus
-1532.226	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1533.990	0.000	trial_start	S 1	Stimulus
+1532.226	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1533.990	0.000	S 1	S 1	Stimulus
 1534.118	0.000	fixation_neutral	S 11	Stimulus
 1534.846	0.000	overlap_neutral	S 12	Stimulus
-1535.074	0.000	antisaccade_target_neutral	S 10	Stimulus
+1535.074	0.000	antisaccade_neutral	S 10	Stimulus
 1535.910	0.000	feedback_window_neutral	S 14	Stimulus
-1535.984	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1537.754	0.000	trial_start	S 1	Stimulus
+1535.984	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1537.754	0.000	S 1	S 1	Stimulus
 1537.906	0.000	fixation_negative	S 31	Stimulus
-1539.232	0.000	participant_response_R1	R 1	Stimulus
-1539.456	0.000	antisaccade_target_negative	S 30	Stimulus
+1539.232	0.000	R 1	R 1	Stimulus
+1539.456	0.000	antisaccade_negative	S 30	Stimulus
 1540.284	0.000	feedback_window_negative	S 34	Stimulus
 1540.402	0.000	black_screen_negative	S 35	Stimulus
-1542.162	0.000	trial_start	S 1	Stimulus
+1542.162	0.000	S 1	S 1	Stimulus
 1542.286	0.000	fixation_neutral	S 11	Stimulus
 1543.214	0.000	overlap_neutral	S 12	Stimulus
-1543.442	0.000	antisaccade_target_neutral	S 10	Stimulus
+1543.442	0.000	antisaccade_neutral	S 10	Stimulus
 1544.276	0.000	feedback_window_neutral	S 14	Stimulus
-1544.314	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1546.078	0.000	trial_start	S 1	Stimulus
+1544.314	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1546.078	0.000	S 1	S 1	Stimulus
 1546.206	0.000	fixation_negative	S 31	Stimulus
-1547.032	0.000	participant_response_R1	R 1	Stimulus
-1547.258	0.000	antisaccade_target_negative	S 30	Stimulus
+1547.032	0.000	R 1	R 1	Stimulus
+1547.258	0.000	antisaccade_negative	S 30	Stimulus
 1548.088	0.000	feedback_window_negative	S 34	Stimulus
 1548.250	0.000	black_screen_negative	S 35	Stimulus
-1550.024	0.000	trial_start	S 1	Stimulus
+1550.024	0.000	S 1	S 1	Stimulus
 1550.178	0.000	fixation_neutral	S 11	Stimulus
 1550.912	0.000	overlap_neutral	S 12	Stimulus
-1551.136	0.000	antisaccade_target_neutral	S 10	Stimulus
+1551.136	0.000	antisaccade_neutral	S 10	Stimulus
 1551.964	0.000	feedback_window_neutral	S 14	Stimulus
-1552.282	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1554.034	0.000	trial_start	S 1	Stimulus
+1552.282	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1554.034	0.000	S 1	S 1	Stimulus
 1554.180	0.000	fixation_neutral	S 11	Stimulus
 1555.298	0.000	overlap_neutral	S 12	Stimulus
-1555.534	0.000	antisaccade_target_neutral	S 10	Stimulus
+1555.534	0.000	antisaccade_neutral	S 10	Stimulus
 1556.352	0.000	feedback_window_neutral	S 14	Stimulus
-1556.450	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1558.224	0.000	trial_start	S 1	Stimulus
+1556.450	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1558.224	0.000	S 1	S 1	Stimulus
 1558.368	0.000	fixation_positive	S 21	Stimulus
 1559.600	0.000	overlap_positive	S 22	Stimulus
-1559.832	0.000	antisaccade_target_positive	S 20	Stimulus
+1559.832	0.000	antisaccade_positive	S 20	Stimulus
 1560.668	0.000	feedback_window_positive	S 24	Stimulus
 1562.138	0.000	black_screen_positive	S 25	Stimulus
-1563.890	0.000	trial_start	S 1	Stimulus
+1563.890	0.000	S 1	S 1	Stimulus
 1564.018	0.000	fixation_neutral	S 11	Stimulus
 1564.952	0.000	overlap_neutral	S 12	Stimulus
-1565.178	0.000	antisaccade_target_neutral	S 10	Stimulus
+1565.178	0.000	antisaccade_neutral	S 10	Stimulus
 1566.004	0.000	feedback_window_neutral	S 14	Stimulus
-1566.460	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1568.220	0.000	trial_start	S 1	Stimulus
+1566.460	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1568.220	0.000	S 1	S 1	Stimulus
 1568.368	0.000	fixation_negative	S 31	Stimulus
-1569.104	0.000	participant_response_R1	R 1	Stimulus
-1569.328	0.000	antisaccade_target_negative	S 30	Stimulus
+1569.104	0.000	R 1	R 1	Stimulus
+1569.328	0.000	antisaccade_negative	S 30	Stimulus
 1570.152	0.000	feedback_window_negative	S 34	Stimulus
 1570.284	0.000	black_screen_negative	S 35	Stimulus
-1572.048	0.000	trial_start	S 1	Stimulus
+1572.048	0.000	S 1	S 1	Stimulus
 1572.174	0.000	fixation_neutral	S 11	Stimulus
 1573.200	0.000	overlap_neutral	S 12	Stimulus
-1573.424	0.000	antisaccade_target_neutral	S 10	Stimulus
+1573.424	0.000	antisaccade_neutral	S 10	Stimulus
 1574.258	0.000	feedback_window_neutral	S 14	Stimulus
-1574.602	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1576.378	0.000	trial_start	S 1	Stimulus
+1574.602	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1576.378	0.000	S 1	S 1	Stimulus
 1576.504	0.000	fixation_negative	S 31	Stimulus
-1577.830	0.000	participant_response_R1	R 1	Stimulus
-1578.056	0.000	antisaccade_target_negative	S 30	Stimulus
+1577.830	0.000	R 1	R 1	Stimulus
+1578.056	0.000	antisaccade_negative	S 30	Stimulus
 1578.892	0.000	feedback_window_negative	S 34	Stimulus
 1579.956	0.000	black_screen_negative	S 35	Stimulus
-1581.732	0.000	trial_start	S 1	Stimulus
+1581.732	0.000	S 1	S 1	Stimulus
 1581.858	0.000	fixation_neutral	S 11	Stimulus
 1582.784	0.000	overlap_neutral	S 12	Stimulus
-1583.012	0.000	antisaccade_target_neutral	S 10	Stimulus
+1583.012	0.000	antisaccade_neutral	S 10	Stimulus
 1583.848	0.000	feedback_window_neutral	S 14	Stimulus
-1584.308	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1586.070	0.000	trial_start	S 1	Stimulus
+1584.308	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1586.070	0.000	S 1	S 1	Stimulus
 1586.220	0.000	fixation_positive	S 21	Stimulus
 1586.954	0.000	overlap_positive	S 22	Stimulus
-1587.180	0.000	antisaccade_target_positive	S 20	Stimulus
+1587.180	0.000	antisaccade_positive	S 20	Stimulus
 1588.006	0.000	feedback_window_positive	S 24	Stimulus
 1588.106	0.000	black_screen_positive	S 25	Stimulus
-1589.880	0.000	trial_start	S 1	Stimulus
+1589.880	0.000	S 1	S 1	Stimulus
 1590.006	0.000	fixation_neutral	S 11	Stimulus
 1591.234	0.000	overlap_neutral	S 12	Stimulus
-1591.458	0.000	antisaccade_target_neutral	S 10	Stimulus
+1591.458	0.000	antisaccade_neutral	S 10	Stimulus
 1592.290	0.000	feedback_window_neutral	S 14	Stimulus
-1592.474	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1594.230	0.000	trial_start	S 1	Stimulus
+1592.474	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1594.230	0.000	S 1	S 1	Stimulus
 1594.378	0.000	fixation_positive	S 21	Stimulus
 1595.896	0.000	overlap_positive	S 22	Stimulus
-1596.128	0.000	antisaccade_target_positive	S 20	Stimulus
+1596.128	0.000	antisaccade_positive	S 20	Stimulus
 1596.966	0.000	feedback_window_positive	S 24	Stimulus
 1597.690	0.000	black_screen_positive	S 25	Stimulus
-1599.446	0.000	trial_start	S 1	Stimulus
+1599.446	0.000	S 1	S 1	Stimulus
 1599.572	0.000	fixation_neutral	S 11	Stimulus
 1600.398	0.000	overlap_neutral	S 12	Stimulus
-1600.624	0.000	antisaccade_target_neutral	S 10	Stimulus
+1600.624	0.000	antisaccade_neutral	S 10	Stimulus
 1601.454	0.000	feedback_window_neutral	S 14	Stimulus
-1601.884	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1603.630	0.000	trial_start	S 1	Stimulus
+1601.884	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1603.630	0.000	S 1	S 1	Stimulus
 1603.758	0.000	fixation_neutral	S 11	Stimulus
 1604.690	0.000	overlap_neutral	S 12	Stimulus
-1604.916	0.000	antisaccade_target_neutral	S 10	Stimulus
+1604.916	0.000	antisaccade_neutral	S 10	Stimulus
 1605.742	0.000	feedback_window_neutral	S 14	Stimulus
-1606.124	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1607.874	0.000	trial_start	S 1	Stimulus
+1606.124	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1607.874	0.000	S 1	S 1	Stimulus
 1608.002	0.000	fixation_neutral	S 11	Stimulus
 1609.534	0.000	overlap_neutral	S 12	Stimulus
-1609.758	0.000	antisaccade_target_neutral	S 10	Stimulus
+1609.758	0.000	antisaccade_neutral	S 10	Stimulus
 1610.582	0.000	feedback_window_neutral	S 14	Stimulus
-1610.844	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1612.600	0.000	trial_start	S 1	Stimulus
+1610.844	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1612.600	0.000	S 1	S 1	Stimulus
 1612.746	0.000	fixation_negative	S 31	Stimulus
-1613.780	0.000	participant_response_R1	R 1	Stimulus
-1614.014	0.000	antisaccade_target_negative	S 30	Stimulus
+1613.780	0.000	R 1	R 1	Stimulus
+1614.014	0.000	antisaccade_negative	S 30	Stimulus
 1614.852	0.000	feedback_window_negative	S 34	Stimulus
 1615.268	0.000	black_screen_negative	S 35	Stimulus
-1617.032	0.000	trial_start	S 1	Stimulus
+1617.032	0.000	S 1	S 1	Stimulus
 1617.160	0.000	fixation_neutral	S 11	Stimulus
 1617.890	0.000	overlap_neutral	S 12	Stimulus
-1618.116	0.000	antisaccade_target_neutral	S 10	Stimulus
+1618.116	0.000	antisaccade_neutral	S 10	Stimulus
 1618.940	0.000	feedback_window_neutral	S 14	Stimulus
-1618.994	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1620.756	0.000	trial_start	S 1	Stimulus
+1618.994	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1620.756	0.000	S 1	S 1	Stimulus
 1620.904	0.000	fixation_negative	S 31	Stimulus
-1621.838	0.000	participant_response_R1	R 1	Stimulus
-1622.062	0.000	antisaccade_target_negative	S 30	Stimulus
+1621.838	0.000	R 1	R 1	Stimulus
+1622.062	0.000	antisaccade_negative	S 30	Stimulus
 1622.888	0.000	feedback_window_negative	S 34	Stimulus
 1624.580	0.000	black_screen_negative	S 35	Stimulus
-1626.346	0.000	trial_start	S 1	Stimulus
+1626.346	0.000	S 1	S 1	Stimulus
 1626.476	0.000	fixation_neutral	S 11	Stimulus
 1627.610	0.000	overlap_neutral	S 12	Stimulus
-1627.834	0.000	antisaccade_target_neutral	S 10	Stimulus
+1627.834	0.000	antisaccade_neutral	S 10	Stimulus
 1628.660	0.000	feedback_window_neutral	S 14	Stimulus
-1629.620	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1631.380	0.000	trial_start	S 1	Stimulus
+1629.620	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1631.380	0.000	S 1	S 1	Stimulus
 1631.534	0.000	fixation_positive	S 21	Stimulus
 1632.460	0.000	overlap_positive	S 22	Stimulus
-1632.684	0.000	antisaccade_target_positive	S 20	Stimulus
+1632.684	0.000	antisaccade_positive	S 20	Stimulus
 1633.512	0.000	feedback_window_positive	S 24	Stimulus
 1635.748	0.000	black_screen_positive	S 25	Stimulus
-1637.508	0.000	trial_start	S 1	Stimulus
+1637.508	0.000	S 1	S 1	Stimulus
 1637.650	0.000	fixation_neutral	S 11	Stimulus
 1638.686	0.000	overlap_neutral	S 12	Stimulus
-1638.922	0.000	antisaccade_target_neutral	S 10	Stimulus
+1638.922	0.000	antisaccade_neutral	S 10	Stimulus
 1639.740	0.000	feedback_window_neutral	S 14	Stimulus
-1640.788	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-1642.552	0.000	trial_start	S 1	Stimulus
+1640.788	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+1642.552	0.000	S 1	S 1	Stimulus
 1642.698	0.000	fixation_positive	S 21	Stimulus
 1643.526	0.000	overlap_positive	S 22	Stimulus
-1643.758	0.000	antisaccade_target_positive	S 20	Stimulus
+1643.758	0.000	antisaccade_positive	S 20	Stimulus
 1644.594	0.000	feedback_window_positive	S 24	Stimulus
 1646.004	0.000	black_screen_positive	S 25	Stimulus
-1647.660	0.000	participant_response_R4	R 4	Stimulus
-1649.714	0.000	participant_response_R4	R 4	Stimulus
-1649.714	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2608.652	0.000	trial_start	S 1	Stimulus
+1647.660	0.000	R 4	R 4	Stimulus
+1649.714	0.000	R 4	R 4	Stimulus
+1649.714	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2608.652	0.000	S 1	S 1	Stimulus
 2608.796	0.000	fixation_negative	S 31	Stimulus
-2610.330	0.000	participant_response_R1	R 1	Stimulus
-2610.554	0.000	antisaccade_target_negative	S 30	Stimulus
+2610.330	0.000	R 1	R 1	Stimulus
+2610.554	0.000	antisaccade_negative	S 30	Stimulus
 2611.580	0.000	feedback_window_negative	S 34	Stimulus
 2611.768	0.000	black_screen_negative	S 35	Stimulus
-2613.518	0.000	trial_start	S 1	Stimulus
+2613.518	0.000	S 1	S 1	Stimulus
 2613.666	0.000	fixation_neutral	S 11	Stimulus
 2614.500	0.000	overlap_neutral	S 12	Stimulus
-2614.734	0.000	antisaccade_target_neutral	S 10	Stimulus
+2614.734	0.000	antisaccade_neutral	S 10	Stimulus
 2615.752	0.000	feedback_window_neutral	S 14	Stimulus
-2616.990	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2618.744	0.000	trial_start	S 1	Stimulus
+2616.990	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2618.744	0.000	S 1	S 1	Stimulus
 2618.890	0.000	fixation_positive	S 21	Stimulus
 2620.020	0.000	overlap_positive	S 22	Stimulus
-2620.244	0.000	antisaccade_target_positive	S 20	Stimulus
+2620.244	0.000	antisaccade_positive	S 20	Stimulus
 2621.272	0.000	feedback_window_positive	S 24	Stimulus
 2621.320	0.000	black_screen_positive	S 25	Stimulus
-2623.066	0.000	trial_start	S 1	Stimulus
+2623.066	0.000	S 1	S 1	Stimulus
 2623.192	0.000	fixation_neutral	S 11	Stimulus
 2624.118	0.000	overlap_neutral	S 12	Stimulus
-2624.346	0.000	antisaccade_target_neutral	S 10	Stimulus
+2624.346	0.000	antisaccade_neutral	S 10	Stimulus
 2625.382	0.000	feedback_window_neutral	S 14	Stimulus
-2626.142	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2627.904	0.000	trial_start	S 1	Stimulus
+2626.142	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2627.904	0.000	S 1	S 1	Stimulus
 2628.028	0.000	fixation_negative	S 31	Stimulus
-2628.752	0.000	participant_response_R1	R 1	Stimulus
-2628.980	0.000	antisaccade_target_negative	S 30	Stimulus
+2628.752	0.000	R 1	R 1	Stimulus
+2628.980	0.000	antisaccade_negative	S 30	Stimulus
 2630.014	0.000	feedback_window_negative	S 34	Stimulus
 2630.576	0.000	black_screen_negative	S 35	Stimulus
-2632.332	0.000	trial_start	S 1	Stimulus
+2632.332	0.000	S 1	S 1	Stimulus
 2632.460	0.000	fixation_neutral	S 11	Stimulus
 2633.784	0.000	overlap_neutral	S 12	Stimulus
-2634.010	0.000	antisaccade_target_neutral	S 10	Stimulus
+2634.010	0.000	antisaccade_neutral	S 10	Stimulus
 2635.044	0.000	feedback_window_neutral	S 14	Stimulus
-2635.280	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2637.060	0.000	trial_start	S 1	Stimulus
+2635.280	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2637.060	0.000	S 1	S 1	Stimulus
 2637.204	0.000	fixation_negative	S 31	Stimulus
-2638.330	0.000	participant_response_R1	R 1	Stimulus
-2638.554	0.000	antisaccade_target_negative	S 30	Stimulus
+2638.330	0.000	R 1	R 1	Stimulus
+2638.554	0.000	antisaccade_negative	S 30	Stimulus
 2639.584	0.000	feedback_window_negative	S 34	Stimulus
 2639.880	0.000	black_screen_negative	S 35	Stimulus
-2641.640	0.000	trial_start	S 1	Stimulus
+2641.640	0.000	S 1	S 1	Stimulus
 2641.790	0.000	fixation_neutral	S 11	Stimulus
 2642.722	0.000	overlap_neutral	S 12	Stimulus
-2642.948	0.000	antisaccade_target_neutral	S 10	Stimulus
+2642.948	0.000	antisaccade_neutral	S 10	Stimulus
 2643.974	0.000	feedback_window_neutral	S 14	Stimulus
-2644.392	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2646.150	0.000	trial_start	S 1	Stimulus
+2644.392	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2646.150	0.000	S 1	S 1	Stimulus
 2646.292	0.000	fixation_positive	S 21	Stimulus
 2647.026	0.000	overlap_positive	S 22	Stimulus
-2647.250	0.000	antisaccade_target_positive	S 20	Stimulus
+2647.250	0.000	antisaccade_positive	S 20	Stimulus
 2648.274	0.000	feedback_window_positive	S 24	Stimulus
 2648.710	0.000	black_screen_positive	S 25	Stimulus
-2650.468	0.000	trial_start	S 1	Stimulus
+2650.468	0.000	S 1	S 1	Stimulus
 2650.612	0.000	fixation_neutral	S 11	Stimulus
 2651.450	0.000	overlap_neutral	S 12	Stimulus
-2651.686	0.000	antisaccade_target_neutral	S 10	Stimulus
+2651.686	0.000	antisaccade_neutral	S 10	Stimulus
 2652.704	0.000	feedback_window_neutral	S 14	Stimulus
-2653.400	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2655.182	0.000	trial_start	S 1	Stimulus
+2653.400	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2655.182	0.000	S 1	S 1	Stimulus
 2655.324	0.000	fixation_positive	S 21	Stimulus
 2656.858	0.000	overlap_positive	S 22	Stimulus
-2657.082	0.000	antisaccade_target_positive	S 20	Stimulus
+2657.082	0.000	antisaccade_positive	S 20	Stimulus
 2658.110	0.000	feedback_window_positive	S 24	Stimulus
 2658.352	0.000	black_screen_positive	S 25	Stimulus
-2660.106	0.000	trial_start	S 1	Stimulus
+2660.106	0.000	S 1	S 1	Stimulus
 2660.234	0.000	fixation_neutral	S 11	Stimulus
 2661.462	0.000	overlap_neutral	S 12	Stimulus
-2661.686	0.000	antisaccade_target_neutral	S 10	Stimulus
+2661.686	0.000	antisaccade_neutral	S 10	Stimulus
 2662.718	0.000	feedback_window_neutral	S 14	Stimulus
-2663.264	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2665.018	0.000	trial_start	S 1	Stimulus
+2663.264	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2665.018	0.000	S 1	S 1	Stimulus
 2665.166	0.000	fixation_negative	S 31	Stimulus
-2666.302	0.000	participant_response_R1	R 1	Stimulus
-2666.526	0.000	antisaccade_target_negative	S 30	Stimulus
+2666.302	0.000	R 1	R 1	Stimulus
+2666.526	0.000	antisaccade_negative	S 30	Stimulus
 2667.552	0.000	feedback_window_negative	S 34	Stimulus
 2668.048	0.000	black_screen_negative	S 35	Stimulus
-2669.820	0.000	trial_start	S 1	Stimulus
+2669.820	0.000	S 1	S 1	Stimulus
 2669.956	0.000	fixation_neutral	S 11	Stimulus
 2670.892	0.000	overlap_neutral	S 12	Stimulus
-2671.116	0.000	antisaccade_target_neutral	S 10	Stimulus
+2671.116	0.000	antisaccade_neutral	S 10	Stimulus
 2672.142	0.000	feedback_window_neutral	S 14	Stimulus
-2672.656	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2674.420	0.000	trial_start	S 1	Stimulus
+2672.656	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2674.420	0.000	S 1	S 1	Stimulus
 2674.544	0.000	fixation_positive	S 21	Stimulus
 2675.268	0.000	overlap_positive	S 22	Stimulus
-2675.496	0.000	antisaccade_target_positive	S 20	Stimulus
+2675.496	0.000	antisaccade_positive	S 20	Stimulus
 2676.532	0.000	feedback_window_positive	S 24	Stimulus
 2676.872	0.000	black_screen_positive	S 25	Stimulus
-2678.630	0.000	trial_start	S 1	Stimulus
+2678.630	0.000	S 1	S 1	Stimulus
 2678.760	0.000	fixation_neutral	S 11	Stimulus
 2679.892	0.000	overlap_neutral	S 12	Stimulus
-2680.118	0.000	antisaccade_target_neutral	S 10	Stimulus
+2680.118	0.000	antisaccade_neutral	S 10	Stimulus
 2681.144	0.000	feedback_window_neutral	S 14	Stimulus
-2681.480	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2683.242	0.000	trial_start	S 1	Stimulus
+2681.480	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2683.242	0.000	S 1	S 1	Stimulus
 2683.390	0.000	fixation_negative	S 31	Stimulus
-2684.726	0.000	participant_response_R1	R 1	Stimulus
-2684.952	0.000	antisaccade_target_negative	S 30	Stimulus
+2684.726	0.000	R 1	R 1	Stimulus
+2684.952	0.000	antisaccade_negative	S 30	Stimulus
 2685.980	0.000	feedback_window_negative	S 34	Stimulus
 2686.304	0.000	black_screen_negative	S 35	Stimulus
-2688.074	0.000	trial_start	S 1	Stimulus
+2688.074	0.000	S 1	S 1	Stimulus
 2688.202	0.000	fixation_neutral	S 11	Stimulus
 2689.134	0.000	overlap_neutral	S 12	Stimulus
-2689.358	0.000	antisaccade_target_neutral	S 10	Stimulus
+2689.358	0.000	antisaccade_neutral	S 10	Stimulus
 2690.386	0.000	feedback_window_neutral	S 14	Stimulus
-2690.760	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2692.522	0.000	trial_start	S 1	Stimulus
+2690.760	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2692.522	0.000	S 1	S 1	Stimulus
 2692.670	0.000	fixation_negative	S 31	Stimulus
-2694.206	0.000	participant_response_R1	R 1	Stimulus
-2694.430	0.000	antisaccade_target_negative	S 30	Stimulus
+2694.206	0.000	R 1	R 1	Stimulus
+2694.430	0.000	antisaccade_negative	S 30	Stimulus
 2695.458	0.000	feedback_window_negative	S 34	Stimulus
 2695.930	0.000	black_screen_negative	S 35	Stimulus
-2697.694	0.000	trial_start	S 1	Stimulus
+2697.694	0.000	S 1	S 1	Stimulus
 2697.820	0.000	fixation_neutral	S 11	Stimulus
 2698.546	0.000	overlap_neutral	S 12	Stimulus
-2698.774	0.000	antisaccade_target_neutral	S 10	Stimulus
+2698.774	0.000	antisaccade_neutral	S 10	Stimulus
 2699.806	0.000	feedback_window_neutral	S 14	Stimulus
-2700.176	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2701.930	0.000	trial_start	S 1	Stimulus
+2700.176	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2701.930	0.000	S 1	S 1	Stimulus
 2702.072	0.000	fixation_negative	S 31	Stimulus
-2703.010	0.000	participant_response_R1	R 1	Stimulus
-2703.236	0.000	antisaccade_target_negative	S 30	Stimulus
+2703.010	0.000	R 1	R 1	Stimulus
+2703.236	0.000	antisaccade_negative	S 30	Stimulus
 2704.262	0.000	feedback_window_negative	S 34	Stimulus
 2704.538	0.000	black_screen_negative	S 35	Stimulus
-2706.294	0.000	trial_start	S 1	Stimulus
+2706.294	0.000	S 1	S 1	Stimulus
 2706.440	0.000	fixation_neutral	S 11	Stimulus
 2707.658	0.000	overlap_neutral	S 12	Stimulus
-2707.884	0.000	antisaccade_target_neutral	S 10	Stimulus
+2707.884	0.000	antisaccade_neutral	S 10	Stimulus
 2708.912	0.000	feedback_window_neutral	S 14	Stimulus
-2709.232	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2710.988	0.000	trial_start	S 1	Stimulus
+2709.232	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2710.988	0.000	S 1	S 1	Stimulus
 2711.132	0.000	fixation_positive	S 21	Stimulus
 2711.970	0.000	overlap_positive	S 22	Stimulus
-2712.206	0.000	antisaccade_target_positive	S 20	Stimulus
+2712.206	0.000	antisaccade_positive	S 20	Stimulus
 2713.226	0.000	feedback_window_positive	S 24	Stimulus
 2713.610	0.000	black_screen_positive	S 25	Stimulus
-2715.376	0.000	trial_start	S 1	Stimulus
+2715.376	0.000	S 1	S 1	Stimulus
 2715.508	0.000	fixation_neutral	S 11	Stimulus
 2717.040	0.000	overlap_neutral	S 12	Stimulus
-2717.266	0.000	antisaccade_target_neutral	S 10	Stimulus
+2717.266	0.000	antisaccade_neutral	S 10	Stimulus
 2718.290	0.000	feedback_window_neutral	S 14	Stimulus
-2718.682	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2720.448	0.000	trial_start	S 1	Stimulus
+2718.682	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2720.448	0.000	S 1	S 1	Stimulus
 2720.604	0.000	fixation_positive	S 21	Stimulus
 2721.330	0.000	overlap_positive	S 22	Stimulus
-2721.554	0.000	antisaccade_target_positive	S 20	Stimulus
+2721.554	0.000	antisaccade_positive	S 20	Stimulus
 2722.582	0.000	feedback_window_positive	S 24	Stimulus
 2723.024	0.000	black_screen_positive	S 25	Stimulus
-2724.796	0.000	trial_start	S 1	Stimulus
+2724.796	0.000	S 1	S 1	Stimulus
 2724.948	0.000	fixation_neutral	S 11	Stimulus
 2726.084	0.000	overlap_neutral	S 12	Stimulus
-2726.308	0.000	antisaccade_target_neutral	S 10	Stimulus
+2726.308	0.000	antisaccade_neutral	S 10	Stimulus
 2727.336	0.000	feedback_window_neutral	S 14	Stimulus
-2728.090	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2729.854	0.000	trial_start	S 1	Stimulus
+2728.090	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2729.854	0.000	S 1	S 1	Stimulus
 2730.010	0.000	fixation_positive	S 21	Stimulus
 2730.838	0.000	overlap_positive	S 22	Stimulus
-2731.068	0.000	antisaccade_target_positive	S 20	Stimulus
+2731.068	0.000	antisaccade_positive	S 20	Stimulus
 2732.104	0.000	feedback_window_positive	S 24	Stimulus
 2732.554	0.000	black_screen_positive	S 25	Stimulus
-2734.324	0.000	trial_start	S 1	Stimulus
+2734.324	0.000	S 1	S 1	Stimulus
 2734.454	0.000	fixation_neutral	S 11	Stimulus
 2735.786	0.000	overlap_neutral	S 12	Stimulus
-2736.010	0.000	antisaccade_target_neutral	S 10	Stimulus
+2736.010	0.000	antisaccade_neutral	S 10	Stimulus
 2737.036	0.000	feedback_window_neutral	S 14	Stimulus
-2738.738	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2740.528	0.000	trial_start	S 1	Stimulus
+2738.738	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2740.528	0.000	S 1	S 1	Stimulus
 2740.670	0.000	fixation_neutral	S 11	Stimulus
 2741.396	0.000	overlap_neutral	S 12	Stimulus
-2741.622	0.000	antisaccade_target_neutral	S 10	Stimulus
+2741.622	0.000	antisaccade_neutral	S 10	Stimulus
 2742.650	0.000	feedback_window_neutral	S 14	Stimulus
-2743.610	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2745.388	0.000	trial_start	S 1	Stimulus
+2743.610	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2745.388	0.000	S 1	S 1	Stimulus
 2745.534	0.000	fixation_negative	S 31	Stimulus
-2747.060	0.000	participant_response_R1	R 1	Stimulus
-2747.284	0.000	antisaccade_target_negative	S 30	Stimulus
+2747.060	0.000	R 1	R 1	Stimulus
+2747.284	0.000	antisaccade_negative	S 30	Stimulus
 2748.304	0.000	feedback_window_negative	S 34	Stimulus
 2748.754	0.000	black_screen_negative	S 35	Stimulus
-2750.518	0.000	trial_start	S 1	Stimulus
+2750.518	0.000	S 1	S 1	Stimulus
 2750.662	0.000	fixation_neutral	S 11	Stimulus
 2751.596	0.000	overlap_neutral	S 12	Stimulus
-2751.820	0.000	antisaccade_target_neutral	S 10	Stimulus
+2751.820	0.000	antisaccade_neutral	S 10	Stimulus
 2752.846	0.000	feedback_window_neutral	S 14	Stimulus
-2753.138	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2754.900	0.000	trial_start	S 1	Stimulus
+2753.138	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2754.900	0.000	S 1	S 1	Stimulus
 2755.046	0.000	fixation_neutral	S 11	Stimulus
 2755.778	0.000	overlap_neutral	S 12	Stimulus
-2756.002	0.000	antisaccade_target_neutral	S 10	Stimulus
+2756.002	0.000	antisaccade_neutral	S 10	Stimulus
 2757.028	0.000	feedback_window_neutral	S 14	Stimulus
-2757.490	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2759.264	0.000	trial_start	S 1	Stimulus
+2757.490	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2759.264	0.000	S 1	S 1	Stimulus
 2759.408	0.000	fixation_negative	S 31	Stimulus
-2760.626	0.000	participant_response_R1	R 1	Stimulus
-2760.850	0.000	antisaccade_target_negative	S 30	Stimulus
+2760.626	0.000	R 1	R 1	Stimulus
+2760.850	0.000	antisaccade_negative	S 30	Stimulus
 2761.874	0.000	feedback_window_negative	S 34	Stimulus
 2762.130	0.000	black_screen_negative	S 35	Stimulus
-2763.888	0.000	trial_start	S 1	Stimulus
+2763.888	0.000	S 1	S 1	Stimulus
 2764.016	0.000	fixation_neutral	S 11	Stimulus
 2765.348	0.000	overlap_neutral	S 12	Stimulus
-2765.574	0.000	antisaccade_target_neutral	S 10	Stimulus
+2765.574	0.000	antisaccade_neutral	S 10	Stimulus
 2766.600	0.000	feedback_window_neutral	S 14	Stimulus
-2766.914	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2768.678	0.000	trial_start	S 1	Stimulus
+2766.914	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2768.678	0.000	S 1	S 1	Stimulus
 2768.834	0.000	fixation_positive	S 21	Stimulus
 2769.558	0.000	overlap_positive	S 22	Stimulus
-2769.782	0.000	antisaccade_target_positive	S 20	Stimulus
+2769.782	0.000	antisaccade_positive	S 20	Stimulus
 2770.810	0.000	feedback_window_positive	S 24	Stimulus
 2771.178	0.000	black_screen_positive	S 25	Stimulus
-2772.926	0.000	trial_start	S 1	Stimulus
+2772.926	0.000	S 1	S 1	Stimulus
 2773.054	0.000	fixation_neutral	S 11	Stimulus
 2773.980	0.000	overlap_neutral	S 12	Stimulus
-2774.208	0.000	antisaccade_target_neutral	S 10	Stimulus
+2774.208	0.000	antisaccade_neutral	S 10	Stimulus
 2775.242	0.000	feedback_window_neutral	S 14	Stimulus
-2775.794	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2777.540	0.000	trial_start	S 1	Stimulus
+2775.794	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2777.540	0.000	S 1	S 1	Stimulus
 2777.692	0.000	fixation_neutral	S 11	Stimulus
 2779.228	0.000	overlap_neutral	S 12	Stimulus
-2779.452	0.000	antisaccade_target_neutral	S 10	Stimulus
+2779.452	0.000	antisaccade_neutral	S 10	Stimulus
 2780.480	0.000	feedback_window_neutral	S 14	Stimulus
-2780.858	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2782.616	0.000	trial_start	S 1	Stimulus
+2780.858	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2782.616	0.000	S 1	S 1	Stimulus
 2782.764	0.000	fixation_positive	S 21	Stimulus
 2783.596	0.000	overlap_positive	S 22	Stimulus
-2783.832	0.000	antisaccade_target_positive	S 20	Stimulus
+2783.832	0.000	antisaccade_positive	S 20	Stimulus
 2784.848	0.000	feedback_window_positive	S 24	Stimulus
 2785.042	0.000	black_screen_positive	S 25	Stimulus
-2786.798	0.000	trial_start	S 1	Stimulus
+2786.798	0.000	S 1	S 1	Stimulus
 2786.910	0.000	fixation_neutral	S 11	Stimulus
 2787.836	0.000	overlap_neutral	S 12	Stimulus
-2788.062	0.000	antisaccade_target_neutral	S 10	Stimulus
+2788.062	0.000	antisaccade_neutral	S 10	Stimulus
 2789.098	0.000	feedback_window_neutral	S 14	Stimulus
-2789.700	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2791.476	0.000	trial_start	S 1	Stimulus
+2789.700	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2791.476	0.000	S 1	S 1	Stimulus
 2791.616	0.000	fixation_positive	S 21	Stimulus
 2792.944	0.000	overlap_positive	S 22	Stimulus
-2793.168	0.000	antisaccade_target_positive	S 20	Stimulus
+2793.168	0.000	antisaccade_positive	S 20	Stimulus
 2794.198	0.000	feedback_window_positive	S 24	Stimulus
 2794.538	0.000	black_screen_positive	S 25	Stimulus
-2796.314	0.000	trial_start	S 1	Stimulus
+2796.314	0.000	S 1	S 1	Stimulus
 2796.462	0.000	fixation_neutral	S 11	Stimulus
 2797.600	0.000	overlap_neutral	S 12	Stimulus
-2797.824	0.000	antisaccade_target_neutral	S 10	Stimulus
+2797.824	0.000	antisaccade_neutral	S 10	Stimulus
 2798.852	0.000	feedback_window_neutral	S 14	Stimulus
-2799.290	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2801.048	0.000	trial_start	S 1	Stimulus
+2799.290	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2801.048	0.000	S 1	S 1	Stimulus
 2801.204	0.000	fixation_negative	S 31	Stimulus
-2801.928	0.000	participant_response_R1	R 1	Stimulus
-2802.152	0.000	antisaccade_target_negative	S 30	Stimulus
+2801.928	0.000	R 1	R 1	Stimulus
+2802.152	0.000	antisaccade_negative	S 30	Stimulus
 2803.178	0.000	feedback_window_negative	S 34	Stimulus
 2803.636	0.000	black_screen_negative	S 35	Stimulus
-2805.394	0.000	trial_start	S 1	Stimulus
+2805.394	0.000	S 1	S 1	Stimulus
 2805.522	0.000	fixation_neutral	S 11	Stimulus
 2806.456	0.000	overlap_neutral	S 12	Stimulus
-2806.680	0.000	antisaccade_target_neutral	S 10	Stimulus
+2806.680	0.000	antisaccade_neutral	S 10	Stimulus
 2807.706	0.000	feedback_window_neutral	S 14	Stimulus
-2808.164	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2809.920	0.000	trial_start	S 1	Stimulus
+2808.164	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2809.920	0.000	S 1	S 1	Stimulus
 2810.072	0.000	fixation_neutral	S 11	Stimulus
 2811.406	0.000	overlap_neutral	S 12	Stimulus
-2811.632	0.000	antisaccade_target_neutral	S 10	Stimulus
+2811.632	0.000	antisaccade_neutral	S 10	Stimulus
 2812.658	0.000	feedback_window_neutral	S 14	Stimulus
-2813.188	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2814.956	0.000	trial_start	S 1	Stimulus
+2813.188	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2814.956	0.000	S 1	S 1	Stimulus
 2815.102	0.000	fixation_positive	S 21	Stimulus
 2816.038	0.000	overlap_positive	S 22	Stimulus
-2816.262	0.000	antisaccade_target_positive	S 20	Stimulus
+2816.262	0.000	antisaccade_positive	S 20	Stimulus
 2817.290	0.000	feedback_window_positive	S 24	Stimulus
 2817.604	0.000	black_screen_positive	S 25	Stimulus
-2819.362	0.000	trial_start	S 1	Stimulus
+2819.362	0.000	S 1	S 1	Stimulus
 2819.488	0.000	fixation_neutral	S 11	Stimulus
 2820.616	0.000	overlap_neutral	S 12	Stimulus
-2820.844	0.000	antisaccade_target_neutral	S 10	Stimulus
+2820.844	0.000	antisaccade_neutral	S 10	Stimulus
 2821.878	0.000	feedback_window_neutral	S 14	Stimulus
-2821.932	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2823.696	0.000	trial_start	S 1	Stimulus
+2821.932	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2823.696	0.000	S 1	S 1	Stimulus
 2823.848	0.000	fixation_neutral	S 11	Stimulus
 2824.584	0.000	overlap_neutral	S 12	Stimulus
-2824.808	0.000	antisaccade_target_neutral	S 10	Stimulus
+2824.808	0.000	antisaccade_neutral	S 10	Stimulus
 2825.834	0.000	feedback_window_neutral	S 14	Stimulus
-2826.236	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2827.992	0.000	trial_start	S 1	Stimulus
+2826.236	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2827.992	0.000	S 1	S 1	Stimulus
 2828.144	0.000	fixation_positive	S 21	Stimulus
 2829.270	0.000	overlap_positive	S 22	Stimulus
-2829.494	0.000	antisaccade_target_positive	S 20	Stimulus
+2829.494	0.000	antisaccade_positive	S 20	Stimulus
 2830.520	0.000	feedback_window_positive	S 24	Stimulus
 2830.884	0.000	black_screen_positive	S 25	Stimulus
-2832.636	0.000	trial_start	S 1	Stimulus
+2832.636	0.000	S 1	S 1	Stimulus
 2832.784	0.000	fixation_neutral	S 11	Stimulus
 2834.102	0.000	overlap_neutral	S 12	Stimulus
-2834.336	0.000	antisaccade_cue_neutral_13	S 13	Stimulus
+2834.336	0.000	S 13	S 13	Stimulus
 2835.374	0.000	feedback_window_neutral	S 14	Stimulus
-2835.820	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2837.572	0.000	trial_start	S 1	Stimulus
+2835.820	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2837.572	0.000	S 1	S 1	Stimulus
 2837.704	0.000	fixation_neutral	S 11	Stimulus
 2838.530	0.000	overlap_neutral	S 12	Stimulus
-2838.754	0.000	antisaccade_target_neutral	S 10	Stimulus
+2838.754	0.000	antisaccade_neutral	S 10	Stimulus
 2839.786	0.000	feedback_window_neutral	S 14	Stimulus
-2840.124	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2841.886	0.000	trial_start	S 1	Stimulus
+2840.124	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2841.886	0.000	S 1	S 1	Stimulus
 2842.034	0.000	fixation_negative	S 31	Stimulus
-2843.470	0.000	participant_response_R1	R 1	Stimulus
-2843.704	0.000	antisaccade_target_negative	S 30	Stimulus
+2843.470	0.000	R 1	R 1	Stimulus
+2843.704	0.000	antisaccade_negative	S 30	Stimulus
 2844.742	0.000	feedback_window_negative	S 34	Stimulus
 2844.966	0.000	black_screen_negative	S 35	Stimulus
-2846.726	0.000	trial_start	S 1	Stimulus
+2846.726	0.000	S 1	S 1	Stimulus
 2846.872	0.000	fixation_neutral	S 11	Stimulus
 2847.808	0.000	overlap_neutral	S 12	Stimulus
-2848.032	0.000	antisaccade_target_neutral	S 10	Stimulus
+2848.032	0.000	antisaccade_neutral	S 10	Stimulus
 2849.058	0.000	feedback_window_neutral	S 14	Stimulus
-2849.700	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2851.476	0.000	trial_start	S 1	Stimulus
+2849.700	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2851.476	0.000	S 1	S 1	Stimulus
 2851.622	0.000	fixation_positive	S 21	Stimulus
 2852.356	0.000	overlap_positive	S 22	Stimulus
-2852.580	0.000	antisaccade_target_positive	S 20	Stimulus
+2852.580	0.000	antisaccade_positive	S 20	Stimulus
 2853.606	0.000	feedback_window_positive	S 24	Stimulus
 2854.364	0.000	black_screen_positive	S 25	Stimulus
-2856.120	0.000	trial_start	S 1	Stimulus
+2856.120	0.000	S 1	S 1	Stimulus
 2856.244	0.000	fixation_neutral	S 11	Stimulus
 2857.772	0.000	overlap_neutral	S 12	Stimulus
-2857.998	0.000	antisaccade_target_neutral	S 10	Stimulus
+2857.998	0.000	antisaccade_neutral	S 10	Stimulus
 2859.032	0.000	feedback_window_neutral	S 14	Stimulus
-2859.652	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2861.408	0.000	trial_start	S 1	Stimulus
+2859.652	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2861.408	0.000	S 1	S 1	Stimulus
 2861.560	0.000	fixation_neutral	S 11	Stimulus
 2862.394	0.000	overlap_neutral	S 12	Stimulus
-2862.630	0.000	antisaccade_target_neutral	S 10	Stimulus
+2862.630	0.000	antisaccade_neutral	S 10	Stimulus
 2863.668	0.000	feedback_window_neutral	S 14	Stimulus
-2864.292	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2866.046	0.000	trial_start	S 1	Stimulus
+2864.292	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2866.046	0.000	S 1	S 1	Stimulus
 2866.174	0.000	fixation_neutral	S 11	Stimulus
 2866.900	0.000	overlap_neutral	S 12	Stimulus
-2867.126	0.000	antisaccade_target_neutral	S 10	Stimulus
+2867.126	0.000	antisaccade_neutral	S 10	Stimulus
 2868.160	0.000	feedback_window_neutral	S 14	Stimulus
-2868.710	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2870.460	0.000	trial_start	S 1	Stimulus
+2868.710	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2870.460	0.000	S 1	S 1	Stimulus
 2870.608	0.000	fixation_negative	S 31	Stimulus
-2871.744	0.000	participant_response_R1	R 1	Stimulus
-2871.968	0.000	antisaccade_target_negative	S 30	Stimulus
+2871.744	0.000	R 1	R 1	Stimulus
+2871.968	0.000	antisaccade_negative	S 30	Stimulus
 2872.994	0.000	feedback_window_negative	S 34	Stimulus
 2873.302	0.000	black_screen_negative	S 35	Stimulus
-2875.066	0.000	trial_start	S 1	Stimulus
+2875.066	0.000	S 1	S 1	Stimulus
 2875.192	0.000	fixation_neutral	S 11	Stimulus
 2875.918	0.000	overlap_neutral	S 12	Stimulus
-2876.146	0.000	antisaccade_target_neutral	S 10	Stimulus
+2876.146	0.000	antisaccade_neutral	S 10	Stimulus
 2877.180	0.000	feedback_window_neutral	S 14	Stimulus
-2877.468	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2879.220	0.000	trial_start	S 1	Stimulus
+2877.468	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2879.220	0.000	S 1	S 1	Stimulus
 2879.378	0.000	fixation_negative	S 31	Stimulus
-2880.204	0.000	participant_response_R1	R 1	Stimulus
-2880.434	0.000	antisaccade_target_negative	S 30	Stimulus
+2880.204	0.000	R 1	R 1	Stimulus
+2880.434	0.000	antisaccade_negative	S 30	Stimulus
 2881.470	0.000	feedback_window_negative	S 34	Stimulus
 2881.822	0.000	black_screen_negative	S 35	Stimulus
-2883.574	0.000	trial_start	S 1	Stimulus
+2883.574	0.000	S 1	S 1	Stimulus
 2883.700	0.000	fixation_neutral	S 11	Stimulus
 2884.926	0.000	overlap_neutral	S 12	Stimulus
-2885.152	0.000	antisaccade_target_neutral	S 10	Stimulus
+2885.152	0.000	antisaccade_neutral	S 10	Stimulus
 2886.184	0.000	feedback_window_neutral	S 14	Stimulus
-2886.644	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2888.400	0.000	trial_start	S 1	Stimulus
+2886.644	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2888.400	0.000	S 1	S 1	Stimulus
 2888.554	0.000	fixation_neutral	S 11	Stimulus
 2890.090	0.000	overlap_neutral	S 12	Stimulus
-2890.316	0.000	antisaccade_target_neutral	S 10	Stimulus
+2890.316	0.000	antisaccade_neutral	S 10	Stimulus
 2891.342	0.000	feedback_window_neutral	S 14	Stimulus
-2891.662	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2893.440	0.000	trial_start	S 1	Stimulus
+2891.662	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2893.440	0.000	S 1	S 1	Stimulus
 2893.586	0.000	fixation_positive	S 21	Stimulus
 2894.820	0.000	overlap_positive	S 22	Stimulus
-2895.054	0.000	antisaccade_target_positive	S 20	Stimulus
+2895.054	0.000	antisaccade_positive	S 20	Stimulus
 2896.092	0.000	feedback_window_positive	S 24	Stimulus
 2896.526	0.000	black_screen_positive	S 25	Stimulus
-2898.292	0.000	trial_start	S 1	Stimulus
+2898.292	0.000	S 1	S 1	Stimulus
 2898.422	0.000	fixation_neutral	S 11	Stimulus
 2899.248	0.000	overlap_neutral	S 12	Stimulus
-2899.472	0.000	antisaccade_target_neutral	S 10	Stimulus
+2899.472	0.000	antisaccade_neutral	S 10	Stimulus
 2900.504	0.000	feedback_window_neutral	S 14	Stimulus
-2901.220	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2902.980	0.000	trial_start	S 1	Stimulus
+2901.220	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2902.980	0.000	S 1	S 1	Stimulus
 2903.130	0.000	fixation_neutral	S 11	Stimulus
 2903.866	0.000	overlap_neutral	S 12	Stimulus
-2904.092	0.000	antisaccade_target_neutral	S 10	Stimulus
+2904.092	0.000	antisaccade_neutral	S 10	Stimulus
 2905.118	0.000	feedback_window_neutral	S 14	Stimulus
-2905.596	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2907.356	0.000	trial_start	S 1	Stimulus
+2905.596	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2907.356	0.000	S 1	S 1	Stimulus
 2907.508	0.000	fixation_negative	S 31	Stimulus
-2908.834	0.000	participant_response_R1	R 1	Stimulus
-2909.060	0.000	antisaccade_target_negative	S 30	Stimulus
+2908.834	0.000	R 1	R 1	Stimulus
+2909.060	0.000	antisaccade_negative	S 30	Stimulus
 2910.088	0.000	feedback_window_negative	S 34	Stimulus
 2910.542	0.000	black_screen_negative	S 35	Stimulus
-2912.304	0.000	trial_start	S 1	Stimulus
+2912.304	0.000	S 1	S 1	Stimulus
 2912.434	0.000	fixation_neutral	S 11	Stimulus
 2913.366	0.000	overlap_neutral	S 12	Stimulus
-2913.592	0.000	antisaccade_target_neutral	S 10	Stimulus
+2913.592	0.000	antisaccade_neutral	S 10	Stimulus
 2914.618	0.000	feedback_window_neutral	S 14	Stimulus
-2915.174	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2916.932	0.000	trial_start	S 1	Stimulus
+2915.174	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2916.932	0.000	S 1	S 1	Stimulus
 2917.060	0.000	fixation_neutral	S 11	Stimulus
 2918.086	0.000	overlap_neutral	S 12	Stimulus
-2918.312	0.000	antisaccade_target_neutral	S 10	Stimulus
+2918.312	0.000	antisaccade_neutral	S 10	Stimulus
 2919.342	0.000	feedback_window_neutral	S 14	Stimulus
-2919.854	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2921.622	0.000	trial_start	S 1	Stimulus
+2919.854	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2921.622	0.000	S 1	S 1	Stimulus
 2921.744	0.000	fixation_positive	S 21	Stimulus
 2922.470	0.000	overlap_positive	S 22	Stimulus
-2922.698	0.000	antisaccade_target_positive	S 20	Stimulus
+2922.698	0.000	antisaccade_positive	S 20	Stimulus
 2923.732	0.000	feedback_window_positive	S 24	Stimulus
 2924.182	0.000	black_screen_positive	S 25	Stimulus
-2925.930	0.000	trial_start	S 1	Stimulus
+2925.930	0.000	S 1	S 1	Stimulus
 2926.058	0.000	fixation_neutral	S 11	Stimulus
 2926.984	0.000	overlap_neutral	S 12	Stimulus
-2927.212	0.000	antisaccade_target_neutral	S 10	Stimulus
+2927.212	0.000	antisaccade_neutral	S 10	Stimulus
 2928.244	0.000	feedback_window_neutral	S 14	Stimulus
-2928.790	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2930.560	0.000	trial_start	S 1	Stimulus
+2928.790	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2930.560	0.000	S 1	S 1	Stimulus
 2930.688	0.000	fixation_neutral	S 11	Stimulus
 2931.812	0.000	overlap_neutral	S 12	Stimulus
-2932.040	0.000	antisaccade_target_neutral	S 10	Stimulus
+2932.040	0.000	antisaccade_neutral	S 10	Stimulus
 2933.074	0.000	feedback_window_neutral	S 14	Stimulus
-2933.478	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2935.254	0.000	trial_start	S 1	Stimulus
+2933.478	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2935.254	0.000	S 1	S 1	Stimulus
 2935.402	0.000	fixation_negative	S 31	Stimulus
-2936.136	0.000	participant_response_R1	R 1	Stimulus
-2936.362	0.000	antisaccade_target_negative	S 30	Stimulus
+2936.136	0.000	R 1	R 1	Stimulus
+2936.362	0.000	antisaccade_negative	S 30	Stimulus
 2937.388	0.000	feedback_window_negative	S 34	Stimulus
 2937.766	0.000	black_screen_negative	S 35	Stimulus
-2939.542	0.000	trial_start	S 1	Stimulus
+2939.542	0.000	S 1	S 1	Stimulus
 2939.666	0.000	fixation_neutral	S 11	Stimulus
 2941.194	0.000	overlap_neutral	S 12	Stimulus
-2941.420	0.000	antisaccade_target_neutral	S 10	Stimulus
+2941.420	0.000	antisaccade_neutral	S 10	Stimulus
 2942.456	0.000	feedback_window_neutral	S 14	Stimulus
-2943.016	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2944.778	0.000	trial_start	S 1	Stimulus
+2943.016	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2944.778	0.000	S 1	S 1	Stimulus
 2944.902	0.000	fixation_negative	S 31	Stimulus
-2945.730	0.000	participant_response_R1	R 1	Stimulus
-2945.954	0.000	antisaccade_target_negative	S 30	Stimulus
+2945.730	0.000	R 1	R 1	Stimulus
+2945.954	0.000	antisaccade_negative	S 30	Stimulus
 2946.986	0.000	feedback_window_negative	S 34	Stimulus
 2947.696	0.000	black_screen_negative	S 35	Stimulus
-2949.444	0.000	trial_start	S 1	Stimulus
+2949.444	0.000	S 1	S 1	Stimulus
 2949.594	0.000	fixation_neutral	S 11	Stimulus
 2950.328	0.000	overlap_neutral	S 12	Stimulus
-2950.552	0.000	antisaccade_target_neutral	S 10	Stimulus
+2950.552	0.000	antisaccade_neutral	S 10	Stimulus
 2951.580	0.000	feedback_window_neutral	S 14	Stimulus
-2951.670	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2953.432	0.000	trial_start	S 1	Stimulus
+2951.670	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2953.432	0.000	S 1	S 1	Stimulus
 2953.580	0.000	fixation_neutral	S 11	Stimulus
 2954.714	0.000	overlap_neutral	S 12	Stimulus
-2954.940	0.000	antisaccade_target_neutral	S 10	Stimulus
+2954.940	0.000	antisaccade_neutral	S 10	Stimulus
 2955.966	0.000	feedback_window_neutral	S 14	Stimulus
-2956.510	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2958.284	0.000	trial_start	S 1	Stimulus
+2956.510	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2958.284	0.000	S 1	S 1	Stimulus
 2958.402	0.000	fixation_positive	S 21	Stimulus
 2959.228	0.000	overlap_positive	S 22	Stimulus
-2959.454	0.000	antisaccade_target_positive	S 20	Stimulus
+2959.454	0.000	antisaccade_positive	S 20	Stimulus
 2960.482	0.000	feedback_window_positive	S 24	Stimulus
 2960.790	0.000	black_screen_positive	S 25	Stimulus
-2962.540	0.000	trial_start	S 1	Stimulus
+2962.540	0.000	S 1	S 1	Stimulus
 2962.666	0.000	fixation_neutral	S 11	Stimulus
 2963.398	0.000	overlap_neutral	S 12	Stimulus
-2963.622	0.000	antisaccade_target_neutral	S 10	Stimulus
+2963.622	0.000	antisaccade_neutral	S 10	Stimulus
 2964.648	0.000	feedback_window_neutral	S 14	Stimulus
-2965.110	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2966.862	0.000	trial_start	S 1	Stimulus
+2965.110	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2966.862	0.000	S 1	S 1	Stimulus
 2967.014	0.000	fixation_neutral	S 11	Stimulus
 2968.348	0.000	overlap_neutral	S 12	Stimulus
-2968.574	0.000	antisaccade_target_neutral	S 10	Stimulus
+2968.574	0.000	antisaccade_neutral	S 10	Stimulus
 2969.600	0.000	feedback_window_neutral	S 14	Stimulus
-2970.190	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2971.958	0.000	trial_start	S 1	Stimulus
+2970.190	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2971.958	0.000	S 1	S 1	Stimulus
 2972.114	0.000	fixation_positive	S 21	Stimulus
 2973.636	0.000	overlap_positive	S 22	Stimulus
-2973.860	0.000	antisaccade_target_positive	S 20	Stimulus
+2973.860	0.000	antisaccade_positive	S 20	Stimulus
 2974.888	0.000	feedback_window_positive	S 24	Stimulus
 2975.166	0.000	black_screen_positive	S 25	Stimulus
-2976.922	0.000	trial_start	S 1	Stimulus
+2976.922	0.000	S 1	S 1	Stimulus
 2977.048	0.000	fixation_neutral	S 11	Stimulus
 2978.174	0.000	overlap_neutral	S 12	Stimulus
-2978.402	0.000	antisaccade_target_neutral	S 10	Stimulus
+2978.402	0.000	antisaccade_neutral	S 10	Stimulus
 2979.436	0.000	feedback_window_neutral	S 14	Stimulus
-2979.744	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2981.512	0.000	trial_start	S 1	Stimulus
+2979.744	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2981.512	0.000	S 1	S 1	Stimulus
 2981.664	0.000	fixation_neutral	S 11	Stimulus
 2982.402	0.000	overlap_neutral	S 12	Stimulus
-2982.626	0.000	antisaccade_target_neutral	S 10	Stimulus
+2982.626	0.000	antisaccade_neutral	S 10	Stimulus
 2983.654	0.000	feedback_window_neutral	S 14	Stimulus
-2983.982	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2985.750	0.000	trial_start	S 1	Stimulus
+2983.982	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2985.750	0.000	S 1	S 1	Stimulus
 2985.896	0.000	fixation_negative	S 31	Stimulus
-2986.830	0.000	participant_response_R1	R 1	Stimulus
-2987.056	0.000	antisaccade_target_negative	S 30	Stimulus
+2986.830	0.000	R 1	R 1	Stimulus
+2987.056	0.000	antisaccade_negative	S 30	Stimulus
 2988.084	0.000	feedback_window_negative	S 34	Stimulus
 2988.424	0.000	black_screen_negative	S 35	Stimulus
-2990.176	0.000	trial_start	S 1	Stimulus
+2990.176	0.000	S 1	S 1	Stimulus
 2990.306	0.000	fixation_neutral	S 11	Stimulus
 2991.638	0.000	overlap_neutral	S 12	Stimulus
-2991.864	0.000	antisaccade_target_neutral	S 10	Stimulus
+2991.864	0.000	antisaccade_neutral	S 10	Stimulus
 2992.890	0.000	feedback_window_neutral	S 14	Stimulus
-2993.614	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-2995.364	0.000	trial_start	S 1	Stimulus
+2993.614	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+2995.364	0.000	S 1	S 1	Stimulus
 2995.492	0.000	fixation_neutral	S 11	Stimulus
 2996.420	0.000	overlap_neutral	S 12	Stimulus
-2996.648	0.000	antisaccade_target_neutral	S 10	Stimulus
+2996.648	0.000	antisaccade_neutral	S 10	Stimulus
 2997.682	0.000	feedback_window_neutral	S 14	Stimulus
-2998.800	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-3000.566	0.000	trial_start	S 1	Stimulus
+2998.800	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+3000.566	0.000	S 1	S 1	Stimulus
 3000.720	0.000	fixation_negative	S 31	Stimulus
-3002.248	0.000	participant_response_R1	R 1	Stimulus
-3002.474	0.000	antisaccade_target_negative	S 30	Stimulus
+3002.248	0.000	R 1	R 1	Stimulus
+3002.474	0.000	antisaccade_negative	S 30	Stimulus
 3003.502	0.000	feedback_window_negative	S 34	Stimulus
 3004.000	0.000	black_screen_negative	S 35	Stimulus
-3005.760	0.000	trial_start	S 1	Stimulus
+3005.760	0.000	S 1	S 1	Stimulus
 3005.908	0.000	fixation_neutral	S 11	Stimulus
 3006.742	0.000	overlap_neutral	S 12	Stimulus
-3006.978	0.000	antisaccade_target_neutral	S 10	Stimulus
+3006.978	0.000	antisaccade_neutral	S 10	Stimulus
 3007.996	0.000	feedback_window_neutral	S 14	Stimulus
-3008.472	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-3010.228	0.000	trial_start	S 1	Stimulus
+3008.472	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+3010.228	0.000	S 1	S 1	Stimulus
 3010.376	0.000	fixation_negative	S 31	Stimulus
-3011.406	0.000	participant_response_R1	R 1	Stimulus
-3011.640	0.000	antisaccade_target_negative	S 30	Stimulus
+3011.406	0.000	R 1	R 1	Stimulus
+3011.640	0.000	antisaccade_negative	S 30	Stimulus
 3012.658	0.000	feedback_window_negative	S 34	Stimulus
 3012.992	0.000	black_screen_negative	S 35	Stimulus
-3014.748	0.000	trial_start	S 1	Stimulus
+3014.748	0.000	S 1	S 1	Stimulus
 3014.864	0.000	fixation_neutral	S 11	Stimulus
 3016.290	0.000	overlap_neutral	S 12	Stimulus
-3016.516	0.000	antisaccade_target_neutral	S 10	Stimulus
+3016.516	0.000	antisaccade_neutral	S 10	Stimulus
 3017.548	0.000	feedback_window_neutral	S 14	Stimulus
-3018.120	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-3019.882	0.000	trial_start	S 1	Stimulus
+3018.120	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+3019.882	0.000	S 1	S 1	Stimulus
 3020.036	0.000	fixation_neutral	S 11	Stimulus
 3020.970	0.000	overlap_neutral	S 12	Stimulus
-3021.194	0.000	antisaccade_target_neutral	S 10	Stimulus
+3021.194	0.000	antisaccade_neutral	S 10	Stimulus
 3022.220	0.000	feedback_window_neutral	S 14	Stimulus
-3022.688	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-3024.456	0.000	trial_start	S 1	Stimulus
+3022.688	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+3024.456	0.000	S 1	S 1	Stimulus
 3024.598	0.000	fixation_positive	S 21	Stimulus
 3025.334	0.000	overlap_positive	S 22	Stimulus
-3025.560	0.000	antisaccade_target_positive	S 20	Stimulus
+3025.560	0.000	antisaccade_positive	S 20	Stimulus
 3026.586	0.000	feedback_window_positive	S 24	Stimulus
 3026.928	0.000	black_screen_positive	S 25	Stimulus
-3028.676	0.000	trial_start	S 1	Stimulus
+3028.676	0.000	S 1	S 1	Stimulus
 3028.818	0.000	fixation_neutral	S 11	Stimulus
 3029.950	0.000	overlap_neutral	S 12	Stimulus
-3030.174	0.000	antisaccade_target_neutral	S 10	Stimulus
+3030.174	0.000	antisaccade_neutral	S 10	Stimulus
 3031.196	0.000	feedback_window_neutral	S 14	Stimulus
-3031.632	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-3033.386	0.000	trial_start	S 1	Stimulus
+3031.632	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+3033.386	0.000	S 1	S 1	Stimulus
 3033.540	0.000	fixation_neutral	S 11	Stimulus
 3034.364	0.000	overlap_neutral	S 12	Stimulus
-3034.596	0.000	antisaccade_target_neutral	S 10	Stimulus
+3034.596	0.000	antisaccade_neutral	S 10	Stimulus
 3035.632	0.000	feedback_window_neutral	S 14	Stimulus
-3035.960	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-3037.732	0.000	trial_start	S 1	Stimulus
+3035.960	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+3037.732	0.000	S 1	S 1	Stimulus
 3037.882	0.000	fixation_negative	S 31	Stimulus
-3038.818	0.000	participant_response_R1	R 1	Stimulus
-3039.042	0.000	antisaccade_target_negative	S 30	Stimulus
+3038.818	0.000	R 1	R 1	Stimulus
+3039.042	0.000	antisaccade_negative	S 30	Stimulus
 3040.066	0.000	feedback_window_negative	S 34	Stimulus
 3040.152	0.000	black_screen_negative	S 35	Stimulus
-3041.900	0.000	trial_start	S 1	Stimulus
+3041.900	0.000	S 1	S 1	Stimulus
 3042.024	0.000	fixation_neutral	S 11	Stimulus
 3043.250	0.000	overlap_neutral	S 12	Stimulus
-3043.474	0.000	antisaccade_target_neutral	S 10	Stimulus
+3043.474	0.000	antisaccade_neutral	S 10	Stimulus
 3044.504	0.000	feedback_window_neutral	S 14	Stimulus
-3044.976	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-3046.740	0.000	trial_start	S 1	Stimulus
+3044.976	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+3046.740	0.000	S 1	S 1	Stimulus
 3046.868	0.000	fixation_neutral	S 11	Stimulus
 3048.296	0.000	overlap_neutral	S 12	Stimulus
-3048.520	0.000	antisaccade_target_neutral	S 10	Stimulus
+3048.520	0.000	antisaccade_neutral	S 10	Stimulus
 3049.552	0.000	feedback_window_neutral	S 14	Stimulus
-3050.064	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-3051.832	0.000	trial_start	S 1	Stimulus
+3050.064	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+3051.832	0.000	S 1	S 1	Stimulus
 3051.990	0.000	fixation_positive	S 21	Stimulus
 3052.814	0.000	overlap_positive	S 22	Stimulus
-3053.046	0.000	antisaccade_target_positive	S 20	Stimulus
+3053.046	0.000	antisaccade_positive	S 20	Stimulus
 3054.082	0.000	feedback_window_positive	S 24	Stimulus
 3054.450	0.000	black_screen_positive	S 25	Stimulus
-3056.202	0.000	trial_start	S 1	Stimulus
+3056.202	0.000	S 1	S 1	Stimulus
 3056.330	0.000	fixation_neutral	S 11	Stimulus
 3057.356	0.000	overlap_neutral	S 12	Stimulus
-3057.580	0.000	antisaccade_target_neutral	S 10	Stimulus
+3057.580	0.000	antisaccade_neutral	S 10	Stimulus
 3058.610	0.000	feedback_window_neutral	S 14	Stimulus
-3058.856	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-3060.626	0.000	trial_start	S 1	Stimulus
+3058.856	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+3060.626	0.000	S 1	S 1	Stimulus
 3060.778	0.000	fixation_neutral	S 11	Stimulus
 3061.512	0.000	overlap_neutral	S 12	Stimulus
-3061.738	0.000	antisaccade_target_neutral	S 10	Stimulus
+3061.738	0.000	antisaccade_neutral	S 10	Stimulus
 3062.764	0.000	feedback_window_neutral	S 14	Stimulus
-3063.114	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-3064.882	0.000	trial_start	S 1	Stimulus
+3063.114	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+3064.882	0.000	S 1	S 1	Stimulus
 3065.034	0.000	fixation_positive	S 21	Stimulus
 3065.958	0.000	overlap_positive	S 22	Stimulus
-3066.182	0.000	antisaccade_target_positive	S 20	Stimulus
+3066.182	0.000	antisaccade_positive	S 20	Stimulus
 3067.210	0.000	feedback_window_positive	S 24	Stimulus
 3067.626	0.000	black_screen_positive	S 25	Stimulus
-3069.388	0.000	trial_start	S 1	Stimulus
+3069.388	0.000	S 1	S 1	Stimulus
 3069.516	0.000	fixation_neutral	S 11	Stimulus
 3071.042	0.000	overlap_neutral	S 12	Stimulus
-3071.268	0.000	antisaccade_target_neutral	S 10	Stimulus
+3071.268	0.000	antisaccade_neutral	S 10	Stimulus
 3072.302	0.000	feedback_window_neutral	S 14	Stimulus
-3072.922	0.000	black_screen_neutral_or_block_end	S 15	Stimulus
-3074.566	0.000	participant_response_R4	R 4	Stimulus
+3072.922	0.000	black_screen_neutral_or_eyes_task_end	S 15	Stimulus
+3074.566	0.000	R 4	R 4	Stimulus

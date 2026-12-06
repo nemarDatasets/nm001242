@@ -1,54 +1,57 @@
 {
   "onset": {
-    "Description": "Event onset relative to start of recording",
-    "Units": "s",
-    "LongName": "Event onset"
+    "LongName": "Event onset",
+    "Description": "Event onset relative to the start of the recording",
+    "Units": "s"
   },
   "duration": {
-    "Description": "Event duration recorded in BrainVision marker file",
-    "Units": "s",
-    "LongName": "Event duration"
+    "LongName": "Event duration",
+    "Description": "Event duration recorded in the BrainVision marker file",
+    "Units": "s"
   },
   "trial_type": {
-    "Description": "Experimental stimulus or response condition decoded from BrainVision marker description",
+    "LongName": "Event category",
+    "Description": "Experimental task or stimulus step explicitly documented in upstream Methods_control.docx (S 6, S 7, S 10-S 12, S 14-S 15, S 20-S 22, S 24-S 25, S 30-S 31, S 34-S 35), or the raw BrainVision marker code when not documented upstream",
     "Levels": {
-      "participant_response_R1": "Participant response marker R 1",
-      "participant_response_R3": "Participant/block control response marker R 3",
-      "participant_response_R4": "Participant/block control response marker R 4",
-      "participant_response_R7": "Participant response marker R 7",
-      "trial_start": "Antisaccade trial start marker",
-      "experiment_control_S3": "Auxiliary block/session control marker S 3",
-      "eyes_open_onset": "Start of eyes-open resting interval (~30 s; two open/close cycles)",
-      "eyes_closed_onset": "Start of eyes-closed resting interval (~30 s; two open/close cycles)",
-      "antisaccade_target_neutral": "Neutral condition peripheral target onset (800 ms, primary saccade outcome)",
-      "fixation_neutral": "Central neutral white-circle fixation stimulus onset (700-1500 ms)",
-      "overlap_neutral": "200 ms overlap of neutral central circle and peripheral square",
-      "antisaccade_cue_neutral_13": "Neutral condition peripheral target onset recoded S 13",
-      "feedback_window_neutral": "Post-target response/feedback window onset (neutral trial)",
-      "black_screen_neutral_or_block_end": "1000 ms inter-trial black screen onset (neutral) or resting block end",
-      "neutral_marker_S16": "Auxiliary neutral trial marker S 16",
-      "antisaccade_cue_neutral_17": "Neutral condition peripheral target onset recoded S 17",
-      "antisaccade_target_positive": "Positive IAPS condition peripheral target onset (800 ms, primary saccade outcome)",
-      "fixation_positive": "Central positive IAPS fixation picture onset (700-1500 ms)",
-      "overlap_positive": "200 ms overlap of positive IAPS picture and peripheral square",
-      "antisaccade_cue_positive_23": "Positive condition peripheral target onset recoded S 23",
-      "feedback_window_positive": "Post-target response/feedback window onset (positive trial)",
-      "black_screen_positive": "1000 ms inter-trial black screen onset (positive trial)",
-      "positive_marker_S26": "Auxiliary positive trial marker S 26",
-      "antisaccade_cue_positive_27": "Positive condition peripheral target onset recoded S 27",
-      "antisaccade_target_negative": "Negative IAPS condition peripheral target onset (800 ms, primary saccade outcome)",
-      "fixation_negative": "Central negative IAPS fixation picture onset (700-1500 ms)",
-      "antisaccade_cue_negative_33": "Negative condition peripheral target onset recoded S 33",
-      "feedback_window_negative": "Post-target response/feedback window onset (negative trial)",
-      "black_screen_negative": "1000 ms inter-trial black screen onset (negative trial)",
-      "antisaccade_cue_negative_37": "Negative condition peripheral target onset recoded S 37"
-    },
-    "LongName": "Event category"
+      "S 1": "not documented upstream",
+      "S 3": "not documented upstream",
+      "open_eyes": "Open-eyes task marker (\"S6 is for the “open eyes” task\"; participants were asked two times to close and open eyes for two minutes, per Methods_control.docx)",
+      "close_eyes": "Close-eyes task marker (\"S7 is for the “close eyes” task\"; participants were asked two times to close and open eyes for two minutes, per Methods_control.docx)",
+      "antisaccade_neutral": "Beginning of the antisaccade task period for neutral stimuli (duration 800 ms, per Methods_control.docx)",
+      "fixation_neutral": "Beginning of the fixation period for neutral stimuli (duration from 700 ms up to 1500 ms, step 100 ms, per Methods_control.docx)",
+      "overlap_neutral": "Beginning of the overlap period for neutral stimuli (duration 200 ms, per Methods_control.docx)",
+      "S 13": "not documented upstream",
+      "feedback_window_neutral": "Beginning of the feedback question window for neutral stimuli (duration 1 minute or until a participant's button response, per Methods_control.docx)",
+      "black_screen_neutral_or_eyes_task_end": "Beginning of the black screen period for neutral stimuli (duration 1000 ms) or end of the open-close eyes task (\"S15 is for the end of the task\", per Methods_control.docx)",
+      "S 16": "not documented upstream",
+      "S 17": "not documented upstream",
+      "antisaccade_positive": "Beginning of the antisaccade task period for positive stimuli (duration 800 ms, per Methods_control.docx)",
+      "fixation_positive": "Beginning of the fixation period for positive stimuli (duration from 700 ms up to 1500 ms, step 100 ms, per Methods_control.docx)",
+      "overlap_positive": "Beginning of the overlap period for positive stimuli (duration 200 ms, per Methods_control.docx)",
+      "S 23": "not documented upstream",
+      "feedback_window_positive": "Beginning of the feedback question window for positive stimuli (duration 1 minute or until a participant's button response, per Methods_control.docx)",
+      "black_screen_positive": "Beginning of the black screen period for positive stimuli (duration 1000 ms, per Methods_control.docx)",
+      "S 26": "not documented upstream",
+      "S 27": "not documented upstream",
+      "antisaccade_negative": "Beginning of the antisaccade task period for negative stimuli (duration 800 ms, per Methods_control.docx)",
+      "fixation_negative": "Beginning of the fixation period for negative stimuli (duration from 700 ms up to 1500 ms, step 100 ms, per Methods_control.docx)",
+      "S 33": "not documented upstream",
+      "feedback_window_negative": "Beginning of the feedback question window for negative stimuli (duration 1 minute or until a participant's button response, per Methods_control.docx)",
+      "black_screen_negative": "Beginning of the black screen period for negative stimuli (duration 1000 ms, per Methods_control.docx)",
+      "S 37": "not documented upstream",
+      "R 1": "not documented upstream",
+      "R 3": "not documented upstream",
+      "R 4": "not documented upstream",
+      "R 7": "not documented upstream"
+    }
   },
   "trigger_code": {
-    "Description": "Original BrainVision marker description string (e.g. S 11, R 1)"
+    "Description": "Exact BrainVision marker description string from the upstream .vmrk file (e.g., S 11, R 1)"
   },
   "marker_type": {
-    "Description": "BrainVision marker category"
+    "Description": "BrainVision marker type field from the upstream .vmrk file",
+    "Levels": {
+      "Stimulus": "BrainVision Stimulus marker"
+    }
   }
 }
