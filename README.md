@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001242-blue)](https://doi.org/10.82901/nemar.nm001242)
+
 # Raw data of the antisaccade task in healthy volunteers (EEG, eyetracking, vegetatics)
 
 ## Overview
