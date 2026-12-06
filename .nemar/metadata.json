@@ -1,12 +1,48 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Raw data of the antisaccade task in healthy volunteers (EEG, eyetracking, vegetatics)",
+  "description": "Raw continuous 500 Hz 63-channel EEG and two peripheral autonomic channels (finger pulse photoplethysmography and galvanic skin response) recorded from 30 right-handed healthy volunteers performing an affective overlap antisaccade task with neutral, positive and negative IAPS stimuli. Data are converted to BIDS-EEG format from a Mendeley Data deposit and serve as the healthy control cohort for comparison with patients with obsessive-compulsive disorder. Some participants also completed an open/closed eyes baseline task.",
+  "methods_description": "EEG was recorded with a 64-channel Brain Products actiCHamp Plus amplifier and actiCAP snap Ag/AgCl electrodes in the extended 10-10 system, at 500 Hz, with online reference FCz, a 0.05-70 Hz hardware bandpass filter and impedances below 10 kOhm. Finger pulse (PPG) and GSR were recorded with BP-BM-50 sensors. Participants performed antisaccade blocks of 100 trials (60 neutral, 20 positive and 20 negative IAPS picture trials), and some completed a preceding open/close eyes task.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Guzal Khayrullina": {},
     "Krystsina Liaukovich": {},
     "Galina Portnova": {},
     "Olga Martynova": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "antisaccade task"
+    },
+    {
+      "term": "emotional stimuli"
+    },
+    {
+      "term": "healthy volunteers"
+    },
+    {
+      "term": "galvanic skin response"
+    },
+    {
+      "term": "photoplethysmography"
+    },
+    {
+      "term": "IAPS"
+    },
+    {
+      "term": "obsessive-compulsive disorder comparison cohort"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17632/h8xrwrmttj.1",
@@ -37,16 +73,18 @@
       "identifier": "10.17632/mvyd3bgjv7.1",
       "identifier_type": "DOI",
       "relation_type": "References"
+    },
+    {
+      "identifier": "10.17632/fttr63xt5k.1",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
-  "title": "Raw data of the antisaccade task in healthy volunteers (EEG, eyetracking, vegetatics)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "6.60 GB (62 files)"
   ],
@@ -59,30 +97,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "Continuous 63-channel EEG recorded at 500 Hz, together with finger pulse photoplethysmography and galvanic skin response channels, from 30 healthy right-handed volunteers performing an affective overlap antisaccade task. Trials used neutral, positive and negative IAPS stimuli. Some participants also have eyes-open and eyes-closed resting baselines. The data serve as the healthy control cohort for a study of obsessive-compulsive disorder and are converted to BIDS-EEG from the original Mendeley Data deposit.",
-  "methods_description": "EEG was acquired with a 64-channel Brain Products actiCHamp Plus amplifier and Easycap actiCAP snap active Ag/AgCl electrodes in the extended 10-10 system. Sampling rate was 500 Hz, the online reference was FCz, the online filter was 0.05-70 Hz, and impedances were below 10 kOhm. Finger pulse (PPG) and GSR were recorded on the right hand. Participants completed three blocks of 100 affective overlap antisaccade trials each (60 neutral, 20 positive IAPS, 20 negative IAPS). Blocks were merged into one continuous file per participant.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "antisaccade task"
-    },
-    {
-      "term": "eye tracking"
-    },
-    {
-      "term": "emotional stimuli"
-    },
-    {
-      "term": "healthy volunteers"
-    },
-    {
-      "term": "obsessive-compulsive disorder"
-    },
-    {
-      "term": "galvanic skin response"
-    }
-  ],
-  "source_hash": "98c7b05ca341c9b492189316675647b8486ef8206f1be1ccbcccb21b22a5b7f2"
+  "source_hash": "e4e7e42e7a698cf030cbb5454caff2fa2a7d24fd3ec611bca7da0f73c7d8b9d8"
 }
