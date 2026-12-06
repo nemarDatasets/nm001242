@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Raw data of the antisaccade task in healthy volunteers (EEG, eyetracking, vegetatics)",
-  "description": "Raw continuous 500 Hz 63-channel EEG and two peripheral autonomic channels (finger pulse photoplethysmography and galvanic skin response) recorded from 30 right-handed healthy volunteers performing an affective overlap antisaccade task with neutral, positive and negative IAPS stimuli. Data are converted to BIDS-EEG format from a Mendeley Data deposit and serve as the healthy control cohort for comparison with patients with obsessive-compulsive disorder. Some participants also completed an open/closed eyes baseline task.",
-  "methods_description": "EEG was recorded with a 64-channel Brain Products actiCHamp Plus amplifier and actiCAP snap Ag/AgCl electrodes in the extended 10-10 system, at 500 Hz, with online reference FCz, a 0.05-70 Hz hardware bandpass filter and impedances below 10 kOhm. Finger pulse (PPG) and GSR were recorded with BP-BM-50 sensors. Participants performed antisaccade blocks of 100 trials (60 neutral, 20 positive and 20 negative IAPS picture trials), and some completed a preceding open/close eyes task.",
+  "description": "Continuous 63-channel scalp EEG recorded at 500 Hz, together with two peripheral autonomic channels (finger photoplethysmography and galvanic skin response), from 30 right-handed healthy volunteers performing an affective overlap antisaccade task. The task used neutral, positive and negative IAPS stimuli, and some participants also completed an open/closed eyes baseline. The data serve as the healthy control cohort for studies of antisaccade performance and affective processing in obsessive-compulsive disorder, and were converted to BIDS from a Mendeley Data deposit.",
+  "methods_description": "EEG was recorded with a 64-channel Brain Products actiCHamp Plus amplifier and Easycap actiCAP snap Ag/AgCl electrodes in the extended 10-10 system. Sampling rate was 500 Hz, the online reference was FCz, the hardware bandpass was 0.05-70 Hz, and impedances were kept below 10 kOhm. Finger photoplethysmography and GSR were recorded with BP-BM-50 sensors. Participants completed blocks of 100 antisaccade trials each (60 neutral, 20 positive and 20 negative), and some also completed an open/closed eyes task.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,27 +20,19 @@
       "term": "antisaccade task"
     },
     {
-      "term": "emotional stimuli"
+      "term": "eye tracking"
+    },
+    {
+      "term": "emotion"
     },
     {
       "term": "healthy volunteers"
     },
     {
+      "term": "obsessive-compulsive disorder"
+    },
+    {
       "term": "galvanic skin response"
-    },
-    {
-      "term": "photoplethysmography"
-    },
-    {
-      "term": "IAPS"
-    },
-    {
-      "term": "obsessive-compulsive disorder comparison cohort"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -52,7 +44,7 @@
     {
       "identifier": "10.1016/j.ijpsycho.2024.112475",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.1016/j.ijpsycho.2023.08.009",
@@ -95,7 +87,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "e4e7e42e7a698cf030cbb5454caff2fa2a7d24fd3ec611bca7da0f73c7d8b9d8"
+  "source_hash": "646ebbfab50c3c72d376b283db71f270d9174a8b79bf2cb398a7f82b6941b417"
 }
